@@ -10,8 +10,8 @@
 <itunes:summary>Sami Sulieman, entreprenör och rådgivare i Malmö, om kapital, strategi och affärer. Finansiering, affärsmodell, kommersialisering och exit, i korta samtal byggda på hans egna artiklar. Avsnitten görs med AI: Samis röst är en AI-kopia gjord med hans tillstånd.</itunes:summary>
 <itunes:author>Sami Sulieman</itunes:author>
 <itunes:owner><itunes:name>Sami Sulieman</itunes:name><itunes:email>sami@karmaninvest.se</itunes:email></itunes:owner>
-<itunes:image href="https://samisulieman.se/podd/cover.jpg"/>
-<image><url>https://samisulieman.se/podd/cover.jpg</url><title>Sami Sulieman Podd</title><link>https://samisulieman.se/podd/</link></image>
+<itunes:image href="https://samisulieman.se/podd/cover-v2.jpg"/>
+<image><url>https://samisulieman.se/podd/cover-v2.jpg</url><title>Sami Sulieman Podd</title><link>https://samisulieman.se/podd/</link></image>
 <itunes:category text="Business"><itunes:category text="Entrepreneurship"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
@@ -29,7 +29,7 @@
 <itunes:episode>1</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://samisulieman.se/podd/cover.jpg"/>
+<itunes:image href="https://samisulieman.se/podd/cover-v2.jpg"/>
 <podcast:transcript url="https://samisulieman.se/podd/avsnitt-1-validera-innan-du-skalar/transkript.txt" type="text/plain" language="sv"/>
 </item>
 </channel>

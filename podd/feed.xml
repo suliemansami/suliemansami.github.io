@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Sami Sulieman Podd</title>
+<link>https://samisulieman.se/podd/</link>
+<atom:link href="https://samisulieman.se/podd/feed.xml" rel="self" type="application/rss+xml"/>
+<language>sv</language>
+<copyright>© 2026 Sami Sulieman</copyright>
+<description>Sami Sulieman, entreprenör och rådgivare i Malmö, om kapital, strategi och affärer. Finansiering, affärsmodell, kommersialisering och exit, i korta samtal byggda på hans egna artiklar. Avsnitten görs med AI: Samis röst är en AI-kopia gjord med hans tillstånd.</description>
+<itunes:summary>Sami Sulieman, entreprenör och rådgivare i Malmö, om kapital, strategi och affärer. Finansiering, affärsmodell, kommersialisering och exit, i korta samtal byggda på hans egna artiklar. Avsnitten görs med AI: Samis röst är en AI-kopia gjord med hans tillstånd.</itunes:summary>
+<itunes:author>Sami Sulieman</itunes:author>
+<itunes:owner><itunes:name>Sami Sulieman</itunes:name><itunes:email>sami@karmaninvest.se</itunes:email></itunes:owner>
+<itunes:image href="https://samisulieman.se/podd/cover.jpg"/>
+<image><url>https://samisulieman.se/podd/cover.jpg</url><title>Sami Sulieman Podd</title><link>https://samisulieman.se/podd/</link></image>
+<itunes:category text="Business"><itunes:category text="Entrepreneurship"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<podcast:locked>no</podcast:locked>
+<podcast:person role="host" href="https://samisulieman.se/" img="https://samisulieman.se/sami-sulieman.jpg">Sami Sulieman</podcast:person>
+<item>
+<title>Därför faller de flesta GTM-planer: validera innan du skalar</title>
+<link>https://samisulieman.se/podd/avsnitt-1-validera-innan-du-skalar/</link>
+<guid isPermaLink="false">samisulieman-podd-1</guid>
+<pubDate>Sat, 28 Nov 2026 23:30:00 +0100</pubDate>
+<description>Sami Sulieman, entreprenör och rådgivare i Malmö, om varför så många planer för att ta en produkt till marknaden faller redan i grunden. Grundarmagi, dödens dal, fem vanliga misstag och de två frågor du måste kunna svara på innan du skriver planen. Avsnittet är gjort med AI: Samis röst är en AI-kopia gjord med hans tillstånd, och samtalet bygger på hans egen artikel.</description>
+<content:encoded><![CDATA[<p>Sami Sulieman, entreprenör och rådgivare i Malmö, om varför så många planer för att ta en produkt till marknaden faller redan i grunden. Grundarmagi, dödens dal, fem vanliga misstag och de två frågor du måste kunna svara på innan du skriver planen. Avsnittet är gjort med AI: Samis röst är en AI-kopia gjord med hans tillstånd, och samtalet bygger på hans egen artikel.</p><p>Transkript och artikel: <a href="https://samisulieman.se/podd/avsnitt-1-validera-innan-du-skalar/">https://samisulieman.se/podd/avsnitt-1-validera-innan-du-skalar/</a></p>]]></content:encoded>
+<enclosure url="https://samisulieman.se/podd/media/sami-sulieman-podd-avsnitt-1.mp3" length="5308125" type="audio/mpeg"/>
+<itunes:duration>265</itunes:duration>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://samisulieman.se/podd/cover.jpg"/>
+<podcast:transcript url="https://samisulieman.se/podd/avsnitt-1-validera-innan-du-skalar/transkript.txt" type="text/plain" language="sv"/>
+</item>
+</channel>
+</rss>

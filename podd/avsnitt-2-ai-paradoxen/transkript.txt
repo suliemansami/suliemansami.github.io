@@ -1,0 +1,43 @@
+Programledare: Det här är podden med Sami Sulieman, entreprenör och rådgivare i Malmö. Innan vi börjar vill jag säga att avsnittet är gjort med AI. Samis röst är en AI-kopia, gjord med hans tillstånd. Samtalet bygger på hans egen artikel.
+
+Programledare: Sami, i dag pratar vi om det du kallar AI-paradoxen. Alla investerar i AI, men du säger att de flesta investerar fel. Vad menar du?
+
+Sami Sulieman: Alla rusar in. Ingen bygger grunden. Man köper ett verktyg, får en snabb effekt och kallar det en AI-strategi. Det är det inte. Det är en inköpsorder.
+
+Programledare: Men snabba effekter är väl bra?
+
+Sami Sulieman: De är bra. De är bara inte nog. Kortsiktiga vinster är lätta att visa i en kvartalsrapport. Långsiktig förmåga syns inte förrän man behöver den. Och då är det för sent att börja bygga.
+
+Programledare: Var kommer brådskan ifrån?
+
+Sami Sulieman: Pandemin satte fart på allt. Efterfrågan på mjukvara som tjänst exploderade, och plötsligt ville alla vara investerare i det. Samma sak händer nu med AI. Pengarna jagar det som går fort. Inte det som håller.
+
+Programledare: Hur stort är det här egentligen?
+
+Sami Sulieman: Enligt Europeiska revisionsrätten växer den globala AI-marknaden med nästan sexton procent om året fram till tjugotrettio. Då är den värd över sjuhundra miljarder dollar. Frågan är inte om pengarna kommer. Frågan är vem som har byggt något som tar emot dem.
+
+Programledare: Och de flesta har inte det?
+
+Sami Sulieman: Nej. En rapport från IFS visar att bara trettio procent av företagen har en tydlig strategi för AI. Sju av tio kör alltså utan karta. De har verktyg. De har inte en riktning.
+
+Programledare: Vad händer med de bolagen?
+
+Sami Sulieman: Tre saker. Ett. De tappar i konkurrens, för de som byggt grunden kommer att köra om dem. Två. De blir beroende av sina leverantörer. Äger du inte din data och din kompetens, då äger någon annan din framtid. Tre. De bästa människorna går. Talang söker sig dit där det byggs på riktigt.
+
+Programledare: Du pratar mycket om data. Varför är den så viktig?
+
+Sami Sulieman: För att AI aldrig blir bättre än det du matar den med. Det handlar inte om att samla mycket data. Det handlar om att ha rätt data, att den stämmer och att den går att nå. Utan det bygger du på sand. Snyggt i en demo. Värdelöst i verkligheten.
+
+Programledare: Så vad ska ett bolag göra i stället?
+
+Sami Sulieman: Fem saker. Ett. Skriv en strategi för AI som håller i fem år, inte fem veckor. Vad ska AI göra för affären, och när? Två. Investera i datagrunden innan du köper fler verktyg. Tre. Utbilda dina egna människor. Kompetensen är tillgången, inte licensen. Fyra. Var noga med etik och regler från dag ett. Det är billigare än att städa i efterhand. Fem. Mät allt. Fungerar det inte, ändra kurs. Snabbt.
+
+Programledare: Det låter som mer jobb än att bara köpa ett verktyg.
+
+Sami Sulieman: Det är mer jobb. Det är därför få gör det. Och det är därför de som gör det vinner.
+
+Programledare: Sista ordet?
+
+Sami Sulieman: Ta de snabba vinsterna. Men bygg grunden samtidigt. Annars köper du effektivitet i dag och betalar med konkurrenskraft i morgon.
+
+Programledare: Tack Sami. Hela artikeln finns på samisulieman.org. Och mer om Sami finns på samisulieman.se.

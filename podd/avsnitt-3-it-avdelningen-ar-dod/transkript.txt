@@ -1,0 +1,39 @@
+Programledare: Det här är podden med Sami Sulieman, entreprenör och rådgivare i Malmö. Innan vi börjar vill jag säga att avsnittet är gjort med AI. Samis röst är en AI-kopia, gjord med hans tillstånd. Samtalet bygger på hans egen artikel.
+
+Programledare: Sami, rubriken på din artikel är att IT-avdelningen är död. Det är ganska hårt. Menar du det?
+
+Sami Sulieman: Jag menar det. IT som en egen avdelning, isolerad från affären, har spelat ut sin roll. Teknik finns i allt nu. Men de flesta organisationer är inte byggda för det.
+
+Programledare: Hur märks det i praktiken?
+
+Sami Sulieman: Marknad vill ha automatiserade kampanjflöden. HR vill ha datadrivna verktyg för rekrytering. Sälj vill ha AI i prospekteringen. Alla vill bygga. Och alla står i samma kö hos IT.
+
+Programledare: Vad händer då?
+
+Sami Sulieman: Tre saker. Ett. IT blir en flaskhals. Två. Avdelningarna börjar bygga själva vid sidan av, det som kallas skugg-IT. Tre. Relationen blir en konflikt i stället för ett samarbete. Det är inte en teknikfråga. Det är en organisationsfråga.
+
+Programledare: Så vad är alternativet?
+
+Sami Sulieman: Kompetensen flyttar ut i verksamheten. Varje affärsområde äger sina egna teknikfrågor. Förstår dem, prioriterar dem, driver dem. Centralt finns arkitektur, säkerhet och plattform. IT ska vara infrastrukturen. Inte bromsen. Infrastrukturen, inte bromsen.
+
+Programledare: Finns det någon som redan jobbar så?
+
+Sami Sulieman: Spotify är det tydligaste exemplet. Små team som äger produkt, teknik och resultat. Inget team behöver vänta på IT för att göra en ändring. Och det händer i offentlig sektor också. Bolagsverket bygger nya digitala tjänster i gemensamma team där verksamhet och tekniker sitter ihop.
+
+Programledare: Har du sett effekten själv?
+
+Sami Sulieman: Ja. Ett svenskt industribolag jag jobbade med anställde en egen tech lead i varje affärsområde, med ansvar för automation och förbättringar. De införde förändringar fyra gånger snabbare. Fyra gånger.
+
+Programledare: Vad driver den här förändringen?
+
+Sami Sulieman: Fem saker. Ett. Produktteam som äger ett mål, med tekniken inne i teamet. Två. Verktyg utan kod, så att verksamheten bygger själv i stället för att vänta i en kö. Tre. Data. Varje team måste kunna läsa sina egna siffror. Fyra. Snabba tester. Pröva, misslyckas, lära. Det kräver teknik nära kunden. Fem. Säkerhet och regelefterlevnad som plattform, så att alla kan bygga snabbt och säkert.
+
+Programledare: Vem äger frågan i ett bolag?
+
+Sami Sulieman: Ledningen. Det här är en ledarskapsfråga. En ledning som fortfarande ser IT som en kostnad bromsar sitt eget bolag. Se teknik som affärsstrategi. Ge varje chef ansvar för sina teknikfrågor. Och bygg en gemensam plattform som alla kan bygga på.
+
+Programledare: Sista frågan. Vad ska en vd fråga sig själv i morgon?
+
+Sami Sulieman: En enda sak. Om all teknisk kompetens sitter hos IT, hur länge dröjer det innan en snabbare konkurrent kör om dig?
+
+Programledare: Tack Sami. Hela artikeln finns på samisulieman.org. Och mer om Sami finns på samisulieman.se.

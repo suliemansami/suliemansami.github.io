@@ -1,0 +1,49 @@
+name: Publicera onepager-artikeln
+
+# Tisdag 9 december 2026, 08:30 svensk tid (07:30 UTC, normaltid).
+# Slår ihop grenen onepager-launch med main och startar en Pages-bygge.
+# Körs en gång. Nästa år är grenen redan ihopslagen och jobbet gör ingenting.
+on:
+  schedule:
+    - cron: '30 7 9 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Slå ihop onepager-launch med main
+        run: |
+          git config user.name "Sami Sulieman"
+          git config user.email "sami@karmaninvest.se"
+          git fetch origin onepager-launch
+          if git merge-base --is-ancestor origin/onepager-launch HEAD; then
+            echo "Redan publicerad, inget att göra."
+            exit 0
+          fi
+          git merge --no-ff origin/onepager-launch -m "Publicera: Så skriver du en onepager som får svar"
+          git push origin main
+
+      - name: Starta Pages-bygge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+
+      - name: Kontrollera att artikeln är live
+        run: |
+          for i in $(seq 1 20); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://samisulieman.se/onepager-som-far-svar/?c=$i")
+            echo "Försök $i: $code"
+            if [ "$code" = "200" ]; then exit 0; fi
+            sleep 30
+          done
+          echo "Artikeln svarade inte 200 inom 10 minuter" && exit 1

@@ -1,11 +1,11 @@
 name: Publicera onepager-artikeln
 
-# Tisdag 9 december 2026, 08:30 svensk tid (07:30 UTC, normaltid).
+# Tisdag 8 december 2026, 08:30 svensk tid (07:30 UTC, normaltid).
 # Slår ihop grenen onepager-launch med main och startar en Pages-bygge.
 # Körs en gång. Nästa år är grenen redan ihopslagen och jobbet gör ingenting.
 on:
   schedule:
-    - cron: '30 7 9 12 *'
+    - cron: '30 7 8 12 *'
   workflow_dispatch:
 
 permissions:

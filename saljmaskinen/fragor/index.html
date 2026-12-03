@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sju frågor för en skarpare analys | Säljmaskinen</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#ecebe6;--i:#0b0e14;--au:#c9a24a;--r:#ff3b30;--m:#5b5e66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--g);color:var(--i);font:400 17px/1.6 Inter,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 22px 80px}
+.logo{font:600 15px Inter;text-decoration:none;color:var(--i)}.logo span{color:var(--r)}
+h1{font:600 clamp(2rem,6vw,2.8rem)/1.1 Fraunces,serif;margin:40px 0 12px}
+.lead{font-size:1.1rem;color:var(--m);margin:0 0 32px}
+fieldset{border:0;background:#fff;border-radius:14px;padding:20px 22px;margin:0 0 14px}
+legend{font-weight:600;padding:0;float:left;width:100%;margin-bottom:10px}
+legend span{color:var(--au);font-family:Fraunces,serif;margin-right:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;clear:both}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0}
+.opts b{display:inline-block;font-weight:500;border:1.5px solid #d6d3c8;border-radius:999px;padding:8px 14px;cursor:pointer}
+.opts input:checked+b{background:var(--i);color:#fff;border-color:var(--i)}
+.opts input:focus-visible+b{outline:3px solid var(--au);outline-offset:2px}
+textarea,input[type=email],input[type=text]{width:100%;font:inherit;border:1.5px solid #d6d3c8;border-radius:10px;padding:10px 12px;background:#fff;clear:both;display:block}
+textarea{min-height:84px;resize:vertical}
+.hint{font-size:.9rem;color:var(--m);margin:6px 0 0}
+button{font:600 1rem Inter;background:var(--i);color:#fff;border:0;border-radius:999px;padding:15px 26px;cursor:pointer;margin-top:10px}
+button:focus-visible{outline:3px solid var(--au);outline-offset:3px}
+#e{color:#b3261e;min-height:1.4em}
+.ok{font-size:1.15rem}
+</style>
+</head>
+<body>
+<main>
+<a class="logo" href="https://samisulieman.se/saljmaskinen/">Sami Sulieman<span>.</span></a>
+<h1>Sju frågor. Två minuter. En skarpare analys.</h1>
+<p class="lead">Ju mer vi vet om din verksamhet, desto bättre träffar de tio bolagen vi tar fram åt dig. Allt stannar mellan oss.</p>
+
+<form id="q" action="https://assets.mailerlite.com/jsonp/2180691/forms/205867981413025720/subscribe" method="post" novalidate>
+<input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+<fieldset id="mailbox"><legend>Din mejladress</legend><input type="email" name="fields[email]" autocomplete="email" required><p class="hint">Samma adress som du angav för analysen.</p></fieldset>
+
+<fieldset><legend><span>1</span>Vad är en ny kund värd för er det första året?</legend><div class="opts">
+<label><input type="radio" name="fields[kundvarde]" value="under 25 000 kr"><b>Under 25 000 kr</b></label>
+<label><input type="radio" name="fields[kundvarde]" value="25-100 000 kr"><b>25–100 000 kr</b></label>
+<label><input type="radio" name="fields[kundvarde]" value="100-500 000 kr"><b>100–500 000 kr</b></label>
+<label><input type="radio" name="fields[kundvarde]" value="over 500 000 kr"><b>Över 500 000 kr</b></label></div></fieldset>
+
+<fieldset><legend><span>2</span>Hur många nya kundmöten bokade ni förra månaden?</legend><div class="opts">
+<label><input type="radio" name="fields[moten_per_manad]" value="0"><b>0</b></label>
+<label><input type="radio" name="fields[moten_per_manad]" value="1-2"><b>1–2</b></label>
+<label><input type="radio" name="fields[moten_per_manad]" value="3-5"><b>3–5</b></label>
+<label><input type="radio" name="fields[moten_per_manad]" value="6+"><b>6 eller fler</b></label></div></fieldset>
+
+<fieldset><legend><span>3</span>Var kommer era nya kunder ifrån i dag?</legend><div class="opts">
+<label><input type="checkbox" value="rekommendationer"><b>Rekommendationer</b></label>
+<label><input type="checkbox" value="natverk"><b>Eget nätverk</b></label>
+<label><input type="checkbox" value="egen prospektering"><b>Egen prospektering</b></label>
+<label><input type="checkbox" value="annonser"><b>Annonser</b></label>
+<label><input type="checkbox" value="inkommande"><b>De hittar oss själva</b></label></div>
+<input type="hidden" name="fields[kundkallor]" id="kk"></fieldset>
+
+<fieldset><legend><span>4</span>Vem säljer hos er?</legend><div class="opts">
+<label><input type="radio" name="fields[vem_saljer]" value="agaren"><b>Ägaren</b></label>
+<label><input type="radio" name="fields[vem_saljer]" value="saljare"><b>En eller flera säljare</b></label>
+<label><input type="radio" name="fields[vem_saljer]" value="ingen"><b>Ingen, egentligen</b></label></div></fieldset>
+
+<fieldset><legend><span>5</span>Vem är er drömkund?</legend><textarea name="fields[dromkund]" maxlength="500" placeholder="Bransch, storlek, ort och vem som fattar beslutet"></textarea></fieldset>
+
+<fieldset><legend><span>6</span>Hur många nya kunder vill ni ha de närmaste sex månaderna?</legend><div class="opts">
+<label><input type="radio" name="fields[mal_nya_kunder]" value="1-3"><b>1–3</b></label>
+<label><input type="radio" name="fields[mal_nya_kunder]" value="4-10"><b>4–10</b></label>
+<label><input type="radio" name="fields[mal_nya_kunder]" value="11-25"><b>11–25</b></label>
+<label><input type="radio" name="fields[mal_nya_kunder]" value="25+"><b>Fler än 25</b></label></div></fieldset>
+
+<fieldset><legend><span>7</span>Vad har ni testat som inte fungerat?</legend><textarea name="fields[testat_utan_effekt]" maxlength="500" placeholder="Till exempel annonser, mässor, en säljare som slutade"></textarea></fieldset>
+
+<p id="e" role="alert"></p>
+<button type="submit">Skicka svaren</button>
+</form>
+</main>
+<script>
+(function(){
+var f=document.getElementById('q'),e=document.getElementById('e'),m=f.querySelector('[name="fields[email]"]'),s=null;
+try{s=sessionStorage.getItem('sm_email')}catch(x){}
+if(s){m.value=s;document.getElementById('mailbox').hidden=true;}
+f.addEventListener('submit',function(ev){
+ev.preventDefault();
+if(!m.checkValidity()){document.getElementById('mailbox').hidden=false;e.textContent='Skriv in mejladressen du angav för analysen.';m.focus();return;}
+document.getElementById('kk').value=[].map.call(f.querySelectorAll('.opts input[type=checkbox]:checked'),function(c){return c.value}).join(', ');
+var b=f.querySelector('button');b.disabled=true;
+fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){
+f.innerHTML='<p class="ok" role="status">Tack. Nu blir analysen byggd på dina siffror. Den kommer inom två arbetsdagar.</p>';
+}).catch(function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
+});
+})();
+</script>
+</body>
+</html>

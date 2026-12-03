@@ -399,7 +399,8 @@ f.addEventListener('submit',function(ev){
 var bad=[].filter.call(f.querySelectorAll('input'),function(i){return !i.checkValidity()});
 if(bad.length){ev.preventDefault();e.textContent='Fyll i alla fyra fält. Mejl och webbplats måste vara kompletta.';bad[0].focus();return;}
 ev.preventDefault();var b=f.querySelector('button');if(b)b.disabled=true;
-fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){f.innerHTML='<p class="ok" role="status">Tack. Kolla din inkorg. Analysen kommer inom två arbetsdagar.</p>';}).catch(function(){if(b)b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
+try{sessionStorage.setItem('sm_email',f.querySelector('[name="fields[email]"]').value)}catch(x){}
+fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){f.innerHTML='<p class="ok" role="status">Klart. Analysen kommer inom två arbetsdagar.</p><p class="ok">Vill du ha en skarpare analys? Sju snabba frågor, två minuter.</p><p><a class="btn" href="/saljmaskinen/fragor/">Svara på frågorna</a></p>';}).catch(function(){if(b)b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
 });
 f.addEventListener('input',function(){e.textContent='';});
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;

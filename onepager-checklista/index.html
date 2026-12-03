@@ -24,36 +24,93 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap">
 <link rel="stylesheet" href="/style.css?v=2">
 <style>
+.dl{--panel:#121721;--panel-line:#2a303c;--field-line:#7a7f8a;--gold-hi:#d9b560}
 .dl .wrap{max-width:var(--max)}
-.dl-hero{padding:0}
-.dl-hero .wrap{padding-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px 64px;align-items:center}
-.dl-hero img.cover{display:block;width:100%;max-width:380px;height:auto;justify-self:end;border:1px solid var(--dark-line);margin:0 0 72px}
-.dl-text{padding:56px 0 112px;max-width:46rem}
-@media (max-width:760px){.dl-hero img.cover{justify-self:start;margin:0 0 56px}}
-.dl-text::before{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-bottom:36px}
-.form{max-width:34rem;margin:0 0 20px}
-.form label{display:block;font-size:.875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-3);margin:0 0 8px}
-.form .f{margin:0 0 22px}
-.form input[type=text],.form input[type=email]{width:100%;min-height:56px;padding:0 18px;font:inherit;font-size:1.0625rem;color:var(--on-dark);background:transparent;border:1px solid var(--dark-line);border-radius:0}
-.form input::placeholder{color:var(--on-dark-3)}
+
+/* HERO: en rad, tre ting. Rubrik, formulär, knapp. */
+.lead{background:var(--ink);color:var(--on-dark);padding:0}
+.lead .wrap{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:56px 80px;align-items:center;padding-top:24px;padding-bottom:96px}
+.lead-copy::before{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-bottom:32px}
+.lead-copy .kicker{display:block;font-family:var(--sans);font-size:.9375rem;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-2);margin:0 0 24px;line-height:1.4}
+.lead-copy h1{font-size:clamp(2.75rem,5.4vw,4.75rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 32px}
+.lead-copy .lede{font-size:1.25rem;line-height:1.55;max-width:31rem;color:var(--on-dark-2);margin:0}
+
+/* FORMULÄRPANEL: det enda som ser ut som en yta, så ögat landar här */
+.panel{width:100%;max-width:372px;background:var(--panel);border:1px solid var(--panel-line);border-top:2px solid var(--gold);border-radius:14px;padding:32px 32px 28px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.panel h2{font-size:1.875rem;line-height:1.15;letter-spacing:-.01em;margin:0 0 8px;max-width:none;color:var(--on-dark)}
+.panel .sub{font-size:1rem;line-height:1.5;color:var(--on-dark-2);margin:0 0 28px}
+.form{margin:0}
+.form .f{margin:0 0 20px}
+.form label{display:block;font-size:.9375rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--on-dark);margin:0 0 8px}
+.form input[type=text],.form input[type=email]{display:block;width:100%;height:56px;padding:0 16px;font:inherit;font-size:1.0625rem;color:var(--on-dark);background:var(--ink);border:1px solid var(--field-line);border-radius:10px;-webkit-appearance:none;appearance:none}
+.form input::placeholder{color:#8d9099;opacity:1}
+.form input:hover{border-color:#a2a6af}
 .form input:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
-.form button{min-height:56px;padding:0 34px;font:inherit;font-weight:500;background:var(--on-dark);color:var(--ink);border:0;border-radius:0;cursor:pointer}
-.form button:hover{background:#fff}
-.form button[disabled]{opacity:.6;cursor:wait}
-.form .ml-form-recaptcha{margin:0 0 22px;min-height:78px}
+.form .ml-form-recaptcha{margin:4px 0 24px;min-height:78px}
+.form .ml-form-recaptcha .g-recaptcha{transform-origin:0 0}
 .form .ml-form-embedSubmit{margin:0}
-.form button.loading{display:none}
+.form button.primary{display:block;width:100%;height:56px;padding:0 24px;font:inherit;font-size:1.0625rem;font-weight:600;letter-spacing:-.005em;background:var(--gold);color:var(--ink);border:0;border-radius:10px;cursor:pointer;transition:background .15s}
+.form button.primary:hover{background:var(--gold-hi)}
+.form button.primary:focus-visible{outline:2px solid var(--on-dark);outline-offset:3px}
+.form button[disabled]{opacity:.7;cursor:wait}
+.form button.loading{display:none;width:100%;height:56px;background:var(--gold);border:0;border-radius:10px}
 .form .ml-form-embedSubmitLoad{display:inline-block;width:20px;height:20px}
 .form .ml-form-embedSubmitLoad:after{content:" ";display:block;width:11px;height:11px;margin:1px;border-radius:50%;border:4px solid var(--ink);border-color:var(--ink) var(--ink) var(--ink) transparent;animation:mlspin 1.2s linear infinite}
 @keyframes mlspin{to{transform:rotate(360deg)}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
 .form .ml-error input{border-color:var(--gold);border-width:2px}
 .form .ml-error label{color:var(--gold)}
-.ml-form-successBody{display:none;max-width:34rem;border-top:2px solid var(--gold);padding-top:28px}
-.ml-form-successBody h4{font-family:inherit;font-size:clamp(1.75rem,3vw,2.25rem);line-height:1.15;margin:0 0 16px;color:var(--on-dark)}
-.ml-form-successBody p{color:var(--on-dark-2);font-size:1.125rem}
-.legal{font-size:.9375rem;line-height:1.55;color:var(--on-dark-3);max-width:34rem;margin:20px 0 0}
+.legal{font-size:.875rem;line-height:1.55;color:var(--on-dark-3);margin:18px 0 0}
 .legal a{color:var(--on-dark-2)}
+.ml-form-successBody{display:none}
+.ml-form-successBody h4{font-family:var(--serif);font-weight:400;font-size:1.75rem;line-height:1.15;margin:0 0 12px;color:var(--on-dark)}
+.ml-form-successBody p{color:var(--on-dark-2);font-size:1.0625rem;margin:0}
+
+/* PRODUKTSEKTION: sidorna som produkt, tre rader text */
+.product{background:var(--band);padding:112px 0}
+.product .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px 96px;align-items:center}
+.shots{position:relative;width:100%;max-width:520px;aspect-ratio:1/1.1;justify-self:start}
+.shots img{position:absolute;display:block;width:62%;height:auto;border-radius:6px;background:var(--ink)}
+.shots .s1{left:0;top:0;box-shadow:0 1px 2px rgba(11,14,20,.25),0 24px 48px -16px rgba(11,14,20,.45)}
+.shots .s2{left:38%;top:19%;box-shadow:0 1px 2px rgba(11,14,20,.25),0 32px 64px -16px rgba(11,14,20,.55)}
+.what h2{font-size:clamp(2rem,3.4vw,2.75rem);line-height:1.12;margin:0 0 32px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:44px 1fr;gap:0 8px;padding:24px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows .n{font-family:var(--serif);font-size:1.25rem;line-height:1.3;color:#6b5417}
+.rows h3{font-size:1.5rem;line-height:1.2;margin:0 0 8px}
+.rows p{margin:0;color:var(--text);font-size:1.0625rem;line-height:1.6}
+
+/* AVSLUT */
+.close{padding:112px 0 96px}
+.close .diag{margin:0 auto}
+.close .cta{max-width:764px;margin:40px auto 0}
+.close .btn{margin:0}
+.btn.gold{background:var(--gold);color:var(--ink);font-weight:600;border-radius:10px;min-height:56px;padding:0 32px}
+.btn.gold:hover{background:var(--gold-hi);color:var(--ink)}
+
+/* TACK */
+.thanks-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin:36px 0 0}
+.thanks-actions .btn{margin:0}
+.thanks-actions .note{font-size:.9375rem;color:var(--on-dark-3);margin:0}
+.lead .shots{justify-self:end;max-width:480px}
+.lead .shots img{box-shadow:0 0 0 1px #2c313c,0 40px 80px -24px rgba(0,0,0,.9)}
+
+@media (max-width:900px){
+  .lead .wrap{grid-template-columns:minmax(0,1fr);gap:40px;padding-bottom:72px}
+  .lead-copy h1{font-size:clamp(2.5rem,9vw,3.5rem)}
+  .panel{max-width:440px}
+  .product{padding:80px 0}
+  .product .wrap{grid-template-columns:minmax(0,1fr);gap:56px}
+  .shots{max-width:440px}
+  .lead .shots{justify-self:start}
+  .close{padding:80px 0 72px}
+}
+@media (max-width:480px){
+  .panel{padding:28px 20px 24px;border-radius:12px}
+  .lead .wrap{padding-top:16px}
+}
+@media (prefers-reduced-motion:reduce){.form button.primary{transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -85,15 +142,19 @@
 
 <main id="top">
 
-<section class="hero dl-hero">
+<section class="lead">
   <div class="wrap">
-    <div class="dl-text">
+    <div class="lead-copy">
       <h1><span class="kicker">Checklista för finansiering</span>13 frågor innan du skickar din <em>onepager.</em></h1>
       <p class="lede">En onepager som inte tål en följdfråga ska inte skickas. Här är tretton rader, med en svag och en stark formulering för var och en.</p>
+    </div>
 
+    <div class="panel" id="hamta">
       <div id="mlb2-49440493" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49440493">
         <div class="ml-form-embedWrapper embedForm">
           <div class="ml-form-embedBody">
+            <h2>Hämta checklistan</h2>
+            <p class="sub">PDF, sex sidor. Du får den direkt.</p>
             <form class="form ml-block-form" id="dl-form" action="https://assets.mailerlite.com/jsonp/2180691/forms/205845225096086606/subscribe" data-code="" method="post">
               <div class="f ml-form-fieldRow">
                 <div class="ml-field-group ml-field-name ml-validate-required">
@@ -117,7 +178,7 @@
                 <button disabled="disabled" style="display:none" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Skickar</span></button>
               </div>
               <input type="hidden" name="anticsrf" value="true">
-              <p class="legal">Jag sparar ditt namn och din e-post i MailerLite, min e-posttjänst, för att ge dig checklistan. Uppgifterna säljs aldrig vidare. Du kan be mig ta bort dem när du vill, skriv till <a href="mailto:sami@karmaninvest.se">sami@karmaninvest.se</a>.</p>
+              <p class="legal">Jag sparar namn och e-post i MailerLite för att ge dig checklistan. Uppgifterna säljs aldrig vidare. Vill du att jag tar bort dem, skriv till <a href="mailto:sami@karmaninvest.se">sami@karmaninvest.se</a>.</p>
             </form>
           </div>
           <div class="ml-form-successBody row-success" style="display:none">
@@ -129,24 +190,30 @@
         </div>
       </div>
     </div>
-    <img class="cover" src="/onepager-checklista/omslag.jpg" alt="Omslaget till checklistan 13 frågor innan du skickar din onepager" width="827" height="1170" decoding="async">
   </div>
 </section>
 
-<section class="band">
+<section class="product">
   <div class="wrap">
-    <h2>Vad du får</h2>
-    <div class="grid3">
-      <div class="card"><div class="n">01 TRETTON RADER</div><h3>Hela onepagern, rad för rad</h3><p>Från bolagets första mening till visionen. Varje rad har en fråga som avgör om den håller.</p></div>
-      <div class="card"><div class="n">02 SVAG OCH STARK</div><h3>Se skillnaden, inte bara regeln</h3><p>En svag och en stark formulering för varje rad, så att du ser exakt var din text brister.</p></div>
-      <div class="card"><div class="n">03 SEX SIDOR</div><h3>Läses på en kvart</h3><p>Ingen teori att ta sig igenom. Du går igenom din egen onepager och stryker det du inte kan belägga.</p></div>
+    <div class="shots" aria-hidden="false">
+      <img class="s1" src="/onepager-checklista/omslag.jpg" alt="Omslaget till checklistan 13 frågor innan du skickar din onepager" width="827" height="1170" decoding="async">
+      <img class="s2" src="/onepager-checklista/omslag-exempel.jpg" alt="Sida 2 i checklistan: en färdig onepager för det påhittade bolaget Hyrify" width="827" height="1170" loading="lazy" decoding="async">
+    </div>
+    <div class="what">
+      <h2>Vad du får</h2>
+      <ol class="rows">
+        <li><span class="n">01</span><div><h3>Hela onepagern, rad för rad</h3><p>Från bolagets första mening till visionen. Varje rad har en fråga som avgör om den håller.</p></div></li>
+        <li><span class="n">02</span><div><h3>Se skillnaden, inte bara regeln</h3><p>En svag och en stark formulering för varje rad, så att du ser exakt var din text brister.</p></div></li>
+        <li><span class="n">03</span><div><h3>Läses på en kvart</h3><p>Ingen teori att ta sig igenom. Du går igenom din egen onepager och stryker det du inte kan belägga.</p></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="tight">
+<section class="close">
   <div class="wrap">
     <p class="diag">Jag har suttit på båda sidor av bordet. Läsaren avgör snabbt. <strong>Den som får ett ja har gjort jobbet åt läsaren.</strong></p>
+    <div class="cta"><a class="btn gold" href="#hamta">Hämta checklistan</a></div>
   </div>
 </section>
 
@@ -162,6 +229,20 @@ function ml_webform_success_49440493() {
   try { window.top.location.href = "https://samisulieman.se/onepager-checklista/tack/"; }
   catch (e) { window.location.href = "https://samisulieman.se/onepager-checklista/tack/"; }
 }
+</script>
+<script>
+(function () {
+  var w = document.querySelector('.ml-form-recaptcha');
+  var g = w && w.querySelector('.g-recaptcha');
+  if (!g) return;
+  function fit() {
+    var s = Math.min(1, w.clientWidth / 304);
+    g.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+    w.style.height = s < 1 ? (78 * s) + 'px' : '';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
 </script>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"></script>
 <script>fetch("https://assets.mailerlite.com/jsonp/2180691/forms/205845225096086606/takel")</script>

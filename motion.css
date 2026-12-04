@@ -1,0 +1,49 @@
+/* Rörelse på samisulieman.se. Fyra effekter: sticky nav med glas, scroll reveal, hover feedback, magnetisk knapp.
+   Allt stängs av vid "minska rörelse". Innehållet syns alltid utan JavaScript. 2026-12-04 */
+
+html{scroll-padding-top:88px}
+
+/* 1. Sticky nav med frostat glas */
+header{position:sticky;top:0;z-index:50;transition:background-color .35s ease,box-shadow .35s ease}
+header .nav{transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+header .brand{transition:font-size .35s cubic-bezier(.2,.7,.2,1),color .2s}
+header.scrolled{background:rgba(11,14,20,.74);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 rgba(236,235,230,.08)}
+header.scrolled .nav{padding-top:12px;padding-bottom:12px}
+header.scrolled .brand{font-size:1.25rem}
+
+/* 3. Hover feedback */
+.nav ul a:not(.lang){position:relative;transition:color .2s}
+.nav ul a:not(.lang)::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.nav ul a:not(.lang):hover::after{transform:scaleX(1)}
+.nav .lang{transition:border-color .2s,background-color .2s}
+.nav .lang:hover{border-color:var(--on-dark-3);background:rgba(236,235,230,.06)}
+
+.btn{transition:background-color .25s,color .25s,box-shadow .3s,transform .25s cubic-bezier(.2,.7,.2,1)}
+.btn:not(.ghost):hover{box-shadow:0 14px 34px -14px rgba(0,0,0,.45)}
+.hero .btn:not(.ghost):hover,.dark .btn:not(.ghost):hover{box-shadow:0 14px 40px -12px rgba(201,162,74,.45)}
+.btn:not(.ghost):active{transform:scale(.97)}
+.btn.ghost{transition:color .2s,text-underline-offset .25s}
+.btn.ghost:hover{text-underline-offset:7px}
+
+.card,.steps > div,.proof div{transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.card:hover,.steps > div:hover,.proof div:hover{transform:translateY(-4px)}
+
+.case{transition:padding-left .35s cubic-bezier(.2,.7,.2,1)}
+.case:hover{padding-left:10px}
+.case .meta b{transition:color .25s}
+.case:hover .meta b{color:#6b5417}
+
+.reads a{transition:padding-left .35s cubic-bezier(.2,.7,.2,1),color .2s}
+.reads a:hover{padding-left:10px}
+
+/* 2. Scroll reveal. Klassen sätts bara av motion.js, så utan JavaScript syns allt direkt. */
+.mo .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.mo .rv.in{opacity:1;transform:none}
+
+/* 4. Magnetisk knapp: positionen sätts av motion.js */
+.mag{will-change:transform}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .mo .rv{opacity:1;transform:none}
+}

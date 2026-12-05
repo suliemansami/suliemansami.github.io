@@ -1,0 +1,48 @@
+/* Rörelse på landningssidor och undersidor på samisulieman.se, 2026-12-05.
+   Samma fyra effekter som startsidan (motion.css): sticky nav med glas, scroll reveal, hover feedback, magnetisk knapp.
+   Allt stängs av vid "minska rörelse". Innehållet syns alltid utan JavaScript. Heron animeras aldrig. */
+html{scroll-padding-top:88px}
+
+/* 1a. Sticky nav där menyn ligger i en egen header (leadmagnetsidorna) */
+header:has(> .nav){position:sticky;top:0;z-index:50;transition:background-color .35s ease,box-shadow .35s ease}
+header:has(> .nav) .nav{transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+header:has(> .nav) .brand{transition:font-size .35s cubic-bezier(.2,.7,.2,1),color .2s}
+header.scrolled{background:rgba(11,14,20,.74);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 rgba(236,235,230,.08)}
+header.scrolled .nav{padding-top:12px;padding-bottom:12px}
+header.scrolled .brand{font-size:1.25rem}
+
+/* 1b. Menyn ligger i en mörk ruta tillsammans med heron (säljsidorna). Den fästs av motion-lp.js när man scrollat förbi den. */
+nav.nav.fast{position:fixed;top:0;left:0;right:0;z-index:50;max-width:none!important;padding:12px max(28px,calc((100% - 1104px) / 2))!important;background:rgba(11,14,20,.76);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 1px 0 rgba(236,235,230,.08);animation:mo-ned .45s cubic-bezier(.2,.7,.2,1)}
+nav.nav.fast .brand{font-size:1.25rem}
+@keyframes mo-ned{from{transform:translateY(-100%)}to{transform:none}}
+
+/* 3. Hover feedback */
+.nav ul a{position:relative;transition:color .2s}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.nav ul a:hover::after{transform:scaleX(1)}
+header .nav ul a::after{bottom:8px}
+.btn,.form button.primary{transition:background-color .25s,color .25s,box-shadow .3s,transform .25s cubic-bezier(.2,.7,.2,1)}
+.btn:not(.ghost):hover,.form button.primary:hover{box-shadow:0 14px 40px -12px rgba(201,162,74,.45)}
+.btn:not(.ghost):active,.form button.primary:active{transform:scale(.97)}
+.ghost,.or a{transition:text-underline-offset .25s,color .2s;text-underline-offset:4px}
+.ghost:hover,.or a:hover{text-underline-offset:7px}
+.tier,.steps > li,.proof > div,.stats > div{transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .4s}
+.tier:hover,.steps > li:hover,.proof > div:hover,.stats > div:hover{transform:translateY(-4px)}
+.rows li{transition:padding-left .35s cubic-bezier(.2,.7,.2,1)}
+.rows li:hover{padding-left:10px}
+.list a{transition:padding-left .35s cubic-bezier(.2,.7,.2,1),color .2s}
+.list a:hover{padding-left:10px}
+.shots img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.shots:hover .s2{transform:translateY(-6px)}
+
+/* 2. Scroll reveal. Klassen sätts bara av motion-lp.js. */
+.mo .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.mo .rv.in{opacity:1;transform:none}
+
+/* 4. Magnetisk knapp: positionen sätts av motion-lp.js */
+.mag{will-change:transform}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .mo .rv{opacity:1;transform:none}
+}

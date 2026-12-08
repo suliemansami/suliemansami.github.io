@@ -1,0 +1,43 @@
+/* Layout refinements for the Swedish and English homepages. */
+main > .hero h1 {
+  margin-bottom: clamp(24px, 2.2vw, 32px);
+  text-wrap: balance;
+}
+
+main > .hero .lede {
+  margin-bottom: 20px;
+}
+
+main > .hero .lede + .lede {
+  max-width: 33rem;
+  font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
+  line-height: 1.6;
+  margin-bottom: clamp(24px, 2.25vw, 32px);
+}
+
+main > .tight:has(.proof) {
+  padding-block: clamp(44px, 5vw, 72px);
+}
+
+main > .band:has(.diag) {
+  padding-block: clamp(64px, 7vw, 104px);
+}
+
+main :is(#uppdrag, #work) .case p {
+  max-width: 60ch;
+  line-height: 1.65;
+}
+
+main > .hero h1 .kicker {
+  text-wrap: wrap;
+}
+
+@media (max-width: 760px) {
+  main > .hero > .wrap {
+    padding-top: 20px;
+  }
+
+  main > .hero .hero-text {
+    padding-top: 12px;
+  }
+}

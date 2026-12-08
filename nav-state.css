@@ -1,0 +1,30 @@
+/* Brand red from Sami's existing logo dot; cool silver for other menu links. */
+/* Keep red text legible when the sticky menu passes over a light section. */
+header.scrolled, header.fast, nav.nav.fast {
+  background: rgba(11,14,20,.96) !important;
+}
+.nav ul a:not(.lang), .site-nav a {
+  color: #c7c9ce !important;
+  position: relative;
+}
+.site-nav a[style*="background"] {
+  background: transparent !important;
+  box-shadow: inset 0 0 0 1px #626771;
+}
+.nav ul a:not(.lang):hover, .site-nav a:hover {
+  color: #fff !important;
+}
+.nav ul a[aria-current]:not(.lang), .site-nav a[aria-current] {
+  color: #ff3b30 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: 7px;
+}
+/* Use one underline, without competing with existing animated hover lines. */
+.nav ul a[aria-current]::after, .site-nav a[aria-current]::after {
+  content: none !important;
+}
+.nav ul a:focus-visible, .site-nav a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}

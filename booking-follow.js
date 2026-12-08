@@ -11,6 +11,8 @@
   if (following.hasAttribute('data-booking-existing')) following.removeAttribute('style');
   following.href = opening.hash;
   following.textContent = opening.textContent.trim();
+  const signature = opening.querySelector('.booking-signature');
+  if (signature) following.append(signature.cloneNode(true));
   following.setAttribute('data-booking-follow', '');
   following.hidden = true;
 

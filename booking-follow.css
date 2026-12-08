@@ -1,0 +1,79 @@
+/* One booking action, styled consistently wherever it takes over. */
+html body [data-booking-primary],
+html body a[data-booking-follow]:any-link,
+:is(header .nav ul, header .site-nav) a[data-booking-follow]:any-link {
+  box-sizing: border-box;
+  background: #ff3b30 !important;
+  color: #0b0e14 !important;
+  border: 2px solid #0b0e14;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+html body [data-booking-primary]:hover,
+html body a[data-booking-follow]:hover {
+  background: #ff6258 !important;
+}
+
+html body [data-booking-primary]:focus-visible,
+html body a[data-booking-follow]:focus-visible {
+  outline: 2px solid #ecebe6;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #0b0e14;
+}
+
+html body a[data-booking-follow]:not(:focus-visible) {
+  box-shadow: none;
+}
+
+:is(header .nav ul, header .site-nav) a[data-booking-follow] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+html body a[data-booking-follow]::after {
+  content: none;
+}
+
+[data-booking-follow][hidden],
+[data-booking-slot][hidden] {
+  display: none !important;
+}
+
+html body > a[data-booking-follow] {
+  position: fixed;
+  inset-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  inset-block-end: max(12px, env(safe-area-inset-bottom, 0px));
+  z-index: 49;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 22rem;
+  min-height: 52px;
+  margin-inline: auto;
+  padding: 10px 24px;
+  font: 600 1rem/1.3 Inter, system-ui, sans-serif;
+  text-align: center;
+}
+
+html body > a[data-booking-follow]:not(:focus-visible) {
+  box-shadow: 0 4px 20px rgb(11 14 20 / 24%);
+}
+
+html.booking-follow-mobile {
+  scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+}
+
+body [data-booking-inline] {
+  background: transparent !important;
+  color: #0b0e14 !important;
+  padding-inline: 0 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px;
+}

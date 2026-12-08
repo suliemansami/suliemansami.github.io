@@ -77,7 +77,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .nav ul{display:flex;flex-wrap:wrap;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;font-size:.9375rem;display:inline-block;padding:12px 0;color:var(--on-dark-2)}
 .nav ul a:hover{color:#fff}
-.nav .pill{border:1px solid var(--dark-line);padding:10px 16px;color:var(--on-dark)}
+.nav .pill{border-radius:999px;border:1px solid var(--dark-line);padding:10px 16px;color:var(--on-dark)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-top:48px;padding-bottom:112px}
 .kicker{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-3);margin:0 0 28px}
 .kicker::before{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-bottom:28px}
@@ -86,7 +86,6 @@ h1 em{font-style:italic;color:var(--gold)}
 .lede{font-size:1.25rem;line-height:1.6;color:var(--on-dark-2);max-width:34rem;margin:0 0 36px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;font:500 1rem var(--sans);text-decoration:none;border:0;cursor:pointer;background:var(--ink);color:var(--on-dark)}
 .dark .btn{background:var(--on-dark);color:var(--ink)}
-.btn:hover{background:var(--gold);color:var(--ink)}
 .ghost{display:inline-block;margin-left:24px;padding:16px 0;text-underline-offset:5px}
 .proof{margin-top:40px;padding-top:24px;border-top:1px solid var(--dark-line);font-size:.9375rem;color:var(--on-dark-3);max-width:34rem}
 .cal{background:#141821;border:1px solid var(--dark-line);padding:28px}
@@ -121,13 +120,14 @@ h2.big{font-size:clamp(2rem,3.6vw,3rem);line-height:1.12;letter-spacing:-.02em;m
 .stats span{color:var(--muted);font-size:.9375rem}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
 .steps li{padding:32px 32px 0 0}
-.steps .n{font-family:var(--serif);font-size:3rem;line-height:1;color:var(--gold);display:block;margin-bottom:20px}
+.steps .n{font-family:var(--serif);font-size:3rem;line-height:1;color:#6b5417;display:block;margin-bottom:20px}
 .steps h3{font-size:1.375rem;margin-bottom:12px}
 .steps p{color:var(--text)}
 .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
 .tier{border:1px solid var(--line);padding:36px 32px;display:flex;flex-direction:column;background:var(--ground)}
 .tier.rec{background:var(--ink);color:var(--on-dark);border-color:var(--ink)}
-.tier .tag{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);min-height:20px;margin-bottom:12px}
+.tier .tag{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#6b5417;min-height:20px;margin-bottom:12px}
+.tier.rec .tag{color:var(--gold)}
 .tier h3{font-size:1.75rem;margin-bottom:8px}
 .tier .for{color:var(--muted);margin-bottom:24px}
 .tier.rec .for{color:var(--on-dark-3)}
@@ -141,7 +141,6 @@ h2.big{font-size:clamp(2rem,3.6vw,3rem);line-height:1.12;letter-spacing:-.02em;m
 .tier.rec li{border-color:var(--dark-line)}
 .tier .btn{width:100%}
 .tier.rec .btn{background:var(--on-dark);color:var(--ink)}
-.tier.rec .btn:hover,.tier .btn:hover{background:var(--gold);color:var(--ink)}
 .explain{font-size:1.25rem;line-height:1.6;color:var(--text);max-width:44rem;margin-bottom:56px}
 .fork{display:grid;grid-template-columns:1fr 1fr;gap:48px;border-top:1px solid var(--line);padding-top:32px}
 .fork p{color:var(--text)}
@@ -184,7 +183,8 @@ section{padding:80px 0}
 .vsl{display:flex;justify-content:center}.vsl video{width:100%;max-width:380px;aspect-ratio:9/16;border-radius:18px;background:var(--ink);display:block;box-shadow:0 20px 50px rgba(11,14,20,.18)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Säljmaskinen: så fyller vi din kalender med rätt kunder","description":"Sami Sulieman förklarar Säljmaskinen. Videon är gjord med Samis digitala tvilling, skapad med AI.","thumbnailUrl":"https://samisulieman.se/saljmaskinen/media/saljmaskinen-poster.jpg","contentUrl":"https://samisulieman.se/saljmaskinen/media/saljmaskinen-web.mp4","uploadDate":"2026-12-04","duration":"PT1M27S","inLanguage":"sv"}</script>
-<link rel="stylesheet" href="/motion-lp.css?v=1"><script src="/motion-lp.js?v=1" defer></script><link rel="stylesheet" href="/nav-state.css?v=20261208-1"><script src="/nav-state.js?v=20261208-1" defer></script></head>
+<link rel="stylesheet" href="/motion-lp.css?v=1"><script src="/motion-lp.js?v=1" defer></script><link rel="stylesheet" href="/nav-state.css?v=20261208-3"><script src="/nav-state.js?v=20261208-3" defer></script><link rel="stylesheet" href="/action-capsule.css?v=1">
+</head>
 <body>
 
 <div class="dark">
@@ -203,7 +203,7 @@ section{padding:80px 0}
 <p class="kicker">Säljmaskinen av Sami Sulieman</p>
 <h1>Sluta jaga kunder. <em>Du är bolagets enda säljare. Vi fyller din kalender ändå.</em></h1>
 <p class="lede">Säljmaskinen hittar dina nästa kunder, kontaktar dem i ditt namn och bokar mötena direkt i din kalender. Varje vardag. Du kommer till mötet och stänger affären.</p>
-<a class="btn" href="#priser">Starta Säljmaskinen</a>
+<a class="btn" data-action-capsule data-action-tone="light" href="#priser">Starta Säljmaskinen</a>
 <a class="ghost" href="#analys">Eller få en gratis säljflödesanalys först</a>
 <p class="proof">Byggd av Sami Sulieman, som har tagit ett bolag till börsen och byggt en säljorganisation från noll till 60 anställda på tolv månader.</p>
 </div>
@@ -319,7 +319,7 @@ section{padding:80px 0}
 <p class="price">5 900 <small>kr/mån</small></p>
 <p class="setup"></p>
 <ul><li>Mail som kanal</li><li>300 nya bolag kontaktas varje månad</li><li>Månadsrapport på en sida</li></ul>
-<a class="btn" href="https://buy.stripe.com/8x28wOcKxbe00vqbdscEw00">Starta Bas</a>
+<a class="btn" data-action-capsule href="https://buy.stripe.com/8x28wOcKxbe00vqbdscEw00">Starta Bas</a>
 </div>
 <div class="tier rec">
 <p class="tag">Rekommenderas</p>
@@ -328,7 +328,7 @@ section{padding:80px 0}
 <p class="price">12 900 <small>kr/mån</small></p>
 <p class="setup"></p>
 <ul><li>Mail och LinkedIn</li><li>800 nya bolag kontaktas varje månad</li><li>Vi hanterar alla svar</li><li>Möten bokas direkt i din kalender</li></ul>
-<a class="btn" href="https://buy.stripe.com/8x228qfWJa9W1zu5T8cEw01">Starta Tillväxt</a>
+<a class="btn" data-action-capsule data-action-tone="light" href="https://buy.stripe.com/8x228qfWJa9W1zu5T8cEw01">Starta Tillväxt</a>
 </div>
 <div class="tier">
 <p class="tag"></p>
@@ -337,7 +337,7 @@ section{padding:80px 0}
 <p class="price">24 900 <small>kr/mån</small></p>
 <p class="setup">plus 15 000 kr i uppstart</p>
 <ul><li>Allt i Tillväxt</li><li>Vi skriver om ditt erbjudande</li><li>Strategibrev varje kvartal</li></ul>
-<a class="btn" href="https://buy.stripe.com/fZufZgcKx2Hu3HC81gcEw02">Starta Partner</a>
+<a class="btn" data-action-capsule href="https://buy.stripe.com/fZufZgcKx2Hu3HC81gcEw02">Starta Partner</a>
 </div>
 </div>
 <p class="fine">Bonus i alla nivåer: säljflödesanalysen och listan med dina första hundra målbolag ingår. Priser exklusive moms. Ingen bindningstid. Du säger upp när du vill.</p>
@@ -372,7 +372,7 @@ section{padding:80px 0}
 <div>
 <h2 class="big" id="analys-h">Se vad maskinen hittar åt dig. Gratis.</h2>
 <p class="sub">Fyll i fyra fält. Inom två arbetsdagar får du en analys av ditt säljflöde och tio bolag som borde vara dina kunder.</p>
-<p><a class="btn" href="#priser">Starta Säljmaskinen direkt</a></p>
+<p><a class="btn" data-action-capsule data-action-tone="light" href="#priser">Starta Säljmaskinen direkt</a></p>
 <p class="or">Eller fortsätt vara bolagets enda säljare. Det är också ett val.</p>
 </div>
 <form id="f" action="https://assets.mailerlite.com/jsonp/2180691/forms/205867981413025720/subscribe" method="post" novalidate><input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
@@ -381,7 +381,7 @@ section{padding:80px 0}
 <label>Mejl<input name="fields[email]" type="email" autocomplete="email" required></label>
 <label>Webbplats<input name="fields[webbplats]" type="url" inputmode="url" placeholder="https://" required></label>
 <p class="err" id="e" role="alert"></p>
-<button class="btn" type="submit">Skicka min analys</button>
+<button class="btn" data-action-capsule data-action-tone="light" type="submit">Skicka min analys</button>
 <p class="consent">Vi använder dina uppgifter för att skicka analysen och fem mail om sälj. Du kan avsluta när du vill.</p>
 </form>
 </div>
@@ -399,7 +399,7 @@ var bad=[].filter.call(f.querySelectorAll('input'),function(i){return !i.checkVa
 if(bad.length){ev.preventDefault();e.textContent='Fyll i alla fyra fält. Mejl och webbplats måste vara kompletta.';bad[0].focus();return;}
 ev.preventDefault();var b=f.querySelector('button');if(b)b.disabled=true;
 try{sessionStorage.setItem('sm_email',f.querySelector('[name="fields[email]"]').value)}catch(x){}
-fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){f.innerHTML='<p class="ok" role="status">Klart. Analysen kommer inom två arbetsdagar.</p><p class="ok">Vill du ha en skarpare analys? Sju snabba frågor, två minuter.</p><p><a class="btn" href="/saljmaskinen/fragor/">Svara på frågorna</a></p>';}).catch(function(){if(b)b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
+fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){f.innerHTML='<p class="ok" role="status">Klart. Analysen kommer inom två arbetsdagar.</p><p class="ok">Vill du ha en skarpare analys? Sju snabba frågor, två minuter.</p><p><a class="btn" data-action-capsule data-action-tone="light" href="/saljmaskinen/fragor/">Svara på frågorna</a></p>';}).catch(function(){if(b)b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
 });
 f.addEventListener('input',function(){e.textContent='';});
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;

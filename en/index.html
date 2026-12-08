@@ -111,22 +111,24 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/homepage-layout.css?v=20261208-2">
-<link rel="stylesheet" href="/nav-state.css?v=20261208-1"><script src="/nav-state.js?v=20261208-1" defer></script><link rel="stylesheet" href="/booking-follow.css?v=4">
+<link rel="stylesheet" href="/homepage-layout.css?v=20261208-3">
+<link rel="stylesheet" href="/nav-state.css?v=20261208-3"><script src="/nav-state.js?v=20261208-3" defer></script><link rel="stylesheet" href="/booking-follow.css?v=4">
 <script src="/booking-follow.js?v=2" defer></script>
 </head>
 <body>
 
 <header>
-  <div class="wrap nav">
+  <div class="wrap nav" role="navigation" aria-label="Main menu">
     <a class="brand" href="#top" aria-label="Sami Sulieman">Sami Sulieman<span class="dot">.</span></a>
-    <ul>
+    <button type="button" data-menu-toggle aria-controls="primary-menu" aria-expanded="false">Menu</button>
+    <ul id="primary-menu" data-mobile-menu>
       <li><a href="#pillars">Three pillars</a></li>
       <li><a href="#work">Work</a></li>
+      <li><a href="#offers">Offers</a></li>
       <li><a href="#how">How I work</a></li>
       <li><a href="#writing">Writing</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a class="lang" href="../" hreflang="sv">SV</a></li>
+      <li><a class="lang" href="../" hreflang="sv" aria-label="Svenska">SV</a></li>
     </ul>
   </div>
 </header>
@@ -211,6 +213,16 @@
     <div class="case">
       <div class="meta"><b>Income insurance for business owners</b>Procurement and placement, SMÅA. 2012 to 2013.</div>
       <p>I procured and placed an income insurance for the members of SMÅA, the Swedish unemployment fund for business owners. The cover sat on top of the unemployment fund and was one of Sweden's largest group insurances. Several had tried for years without getting such a solution in place.</p>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="offers" aria-labelledby="offers-heading">
+  <div class="wrap">
+    <h2 id="offers-heading">Offers</h2>
+    <div class="reads">
+      <a href="/saljmaskinen/" hreflang="sv"><b lang="sv">Säljmaskinen</b><span>Book more sales meetings. Available in Swedish.</span></a>
+      <a href="/investerarmagneten/" hreflang="sv"><b lang="sv">Investerarmagneten</b><span>Prepare your next funding round. Available in Swedish.</span></a>
     </div>
   </div>
 </section>

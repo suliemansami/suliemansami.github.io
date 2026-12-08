@@ -28,3 +28,80 @@ header.scrolled, header.fast, nav.nav.fast {
   outline: 2px solid currentColor;
   outline-offset: 4px;
 }
+
+header [data-menu-toggle] { display: none; }
+
+@media (max-width: 760px) {
+  header.mobile-nav-ready [data-menu-toggle] {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid #626771;
+    border-radius: 999px;
+    background: transparent;
+    color: #ecebe6;
+    font: 600 .9375rem/1.2 Inter, system-ui, sans-serif;
+    cursor: pointer;
+  }
+
+  header [data-menu-toggle]::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  header [data-menu-toggle][aria-expanded="true"]::after {
+    transform: translateY(2px) rotate(225deg);
+  }
+
+  header [data-menu-toggle]:focus-visible {
+    outline: 2px solid #ecebe6;
+    outline-offset: 3px;
+  }
+
+  header .nav ul[data-mobile-menu], header .site-nav[data-mobile-menu] {
+    display: flex !important;
+    width: 100%;
+    gap: 0 16px !important;
+  }
+
+  header.mobile-nav-ready [data-menu-toggle][aria-expanded="false"] ~ [data-mobile-menu] {
+    display: none !important;
+  }
+
+  header.mobile-nav-ready .nav ul[data-mobile-menu],
+  header.mobile-nav-ready .site-nav[data-mobile-menu] {
+    position: absolute;
+    inset: 100% 0 auto;
+    z-index: 1;
+    display: grid !important;
+    box-sizing: border-box;
+    max-height: calc(100dvh - 110px);
+    overflow-y: auto;
+    padding: 8px 28px 16px;
+    border-block-start: 1px solid #3a3d44;
+    background: #0b0e14;
+    box-shadow: 0 12px 24px rgb(11 14 20 / 14%);
+  }
+
+  header.mobile-nav-ready [data-mobile-menu] a {
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  header.mobile-nav-ready [data-mobile-menu] a.lang {
+    width: max-content;
+    margin-top: 6px;
+  }
+
+  header [data-mobile-menu] [data-booking-existing]:not([data-booking-follow]) {
+    display: none;
+  }
+}

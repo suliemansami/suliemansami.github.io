@@ -1,6 +1,11 @@
 /* Layout refinements for the Swedish and English homepages. */
+header .nav ul[data-mobile-menu] {
+  gap: clamp(12px, 2vw, 24px);
+}
+
 main > .hero h1 {
   margin-bottom: clamp(24px, 2.2vw, 32px);
+  overflow-wrap: anywhere;
   text-wrap: balance;
 }
 
@@ -34,12 +39,28 @@ main > .hero h1 .kicker {
 
 @media (max-width: 760px) {
   main > .hero > .wrap {
+    grid-template-columns: minmax(0, 1fr);
     padding-top: 20px;
+  }
+
+  main > .hero h1 {
+    font-size: clamp(2rem, 9.5vw, 2.5rem);
   }
 
   main > .hero .hero-text {
     padding-top: 12px;
   }
+}
+
+.offers {
+  padding-block: clamp(56px, 7vw, 96px);
+  background: var(--band);
+}
+
+.offers .reads a {
+  min-height: 52px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 /* Booking actions use the same capsule shape on both homepages. */

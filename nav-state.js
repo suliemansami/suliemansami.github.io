@@ -2,6 +2,40 @@
 (function () {
   var nav = document.querySelector('.site-nav, .nav ul');
   if (!nav) return;
+  var toggle = document.querySelector('[data-menu-toggle]');
+  if (toggle && nav.hasAttribute('data-mobile-menu')) {
+    var menuHeader = toggle.closest('header');
+    var mobile = matchMedia('(max-width: 760px)');
+    function menuOpen() { return toggle.getAttribute('aria-expanded') === 'true'; }
+    function setMenu(open) { toggle.setAttribute('aria-expanded', String(open)); }
+    toggle.addEventListener('click', function () { setMenu(!menuOpen()); });
+    menuHeader.classList.add('mobile-nav-ready');
+    document.addEventListener('click', function (event) {
+      if (menuOpen() && !menuHeader.contains(event.target)) setMenu(false);
+    });
+    menuHeader.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !menuOpen()) return;
+      event.preventDefault();
+      setMenu(false);
+      toggle.focus();
+    });
+    nav.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href]');
+      if (!link || !menuOpen() || !mobile.matches || event.button || event.metaKey ||
+          event.ctrlKey || event.shiftKey || event.altKey) return;
+      setMenu(false);
+      if (!link.getAttribute('href').startsWith('#')) return;
+      var section = document.getElementById(link.hash.slice(1));
+      var destination = section && (section.querySelector('h2') || section);
+      if (!destination) return;
+      if (!destination.hasAttribute('tabindex')) destination.tabIndex = -1;
+      requestAnimationFrame(function () { destination.focus({preventScroll: true}); });
+    });
+    mobile.addEventListener('change', function () {
+      if (mobile.matches && nav.contains(document.activeElement)) toggle.focus();
+      setMenu(false);
+    });
+  }
   var normalize = function (path) { return path.replace(/index\.html$/, '').replace(/\/$/, '') || '/'; };
   var here = normalize(location.pathname);
   var links = Array.from(nav.querySelectorAll('a[href]')).filter(function (link) {
@@ -40,10 +74,10 @@
     var ordered = sections.slice().sort(function (a, b) {
       return a.target.getBoundingClientRect().top - b.target.getBoundingClientRect().top;
     });
-    var active = ordered[0];
+    var active = null;
     ordered.forEach(function (item) { if (item.target.getBoundingClientRect().top <= line) active = item; });
     if (scrollY + innerHeight >= document.documentElement.scrollHeight - 4) active = ordered[ordered.length - 1];
-    mark(active.link, 'location');
+    mark(active ? active.link : null, 'location');
   }
   function schedule() { if (!pending) { pending = true; requestAnimationFrame(update); } }
   addEventListener('scroll', schedule, {passive: true});

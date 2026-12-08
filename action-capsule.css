@@ -1,0 +1,46 @@
+/* Primary actions on offer, article and download pages. */
+a.btn[data-action-capsule],
+button.btn[data-action-capsule],
+.form button.primary[data-action-capsule] {
+  --action-surface: #0b0e14;
+  --action-text: #ecebe6;
+  --action-hover: #252b34;
+  --action-pressed: #0b0e14;
+  min-height: 48px;
+  height: auto;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: var(--action-surface);
+  color: var(--action-text);
+  font-weight: 600;
+  text-align: center;
+}
+
+a.btn[data-action-tone="light"],
+button.btn[data-action-tone="light"],
+.form button.primary[data-action-tone="light"] {
+  --action-surface: #ecebe6;
+  --action-text: #0b0e14;
+  --action-hover: #fff;
+  --action-pressed: #e2dfd6;
+}
+
+a.btn[data-action-capsule]:hover,
+button.btn[data-action-capsule]:hover,
+.form button.primary[data-action-capsule]:hover {
+  background: var(--action-hover);
+  color: var(--action-text);
+}
+
+a.btn[data-action-capsule]:active,
+button.btn[data-action-capsule]:active,
+.form button.primary[data-action-capsule]:active {
+  background: var(--action-pressed);
+}
+
+[data-action-capsule]:focus-visible,
+.form button.primary[data-action-capsule]:focus-visible {
+  outline: 2px solid #8296f5;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #0b0e14;
+}

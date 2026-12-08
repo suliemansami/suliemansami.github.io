@@ -111,22 +111,24 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/homepage-layout.css?v=20261208-2">
-<link rel="stylesheet" href="/nav-state.css?v=20261208-1"><script src="/nav-state.js?v=20261208-1" defer></script><link rel="stylesheet" href="/booking-follow.css?v=4">
+<link rel="stylesheet" href="/homepage-layout.css?v=20261208-3">
+<link rel="stylesheet" href="/nav-state.css?v=20261208-3"><script src="/nav-state.js?v=20261208-3" defer></script><link rel="stylesheet" href="/booking-follow.css?v=4">
 <script src="/booking-follow.js?v=2" defer></script>
 </head>
 <body>
 
 <header>
-  <div class="wrap nav">
+  <div class="wrap nav" role="navigation" aria-label="Huvudmeny">
     <a class="brand" href="#top" aria-label="Sami Sulieman">Sami Sulieman<span class="dot">.</span></a>
-    <ul>
+    <button type="button" data-menu-toggle aria-controls="primary-menu" aria-expanded="false">Meny</button>
+    <ul id="primary-menu" data-mobile-menu>
       <li><a href="#pelare">Tre pelare</a></li>
       <li><a href="#uppdrag">Uppdrag</a></li>
+      <li><a href="#offers">Erbjudanden</a></li>
       <li><a href="#sa">Så arbetar jag</a></li>
       <li><a href="#skriver">Skriver</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
-      <li><a class="lang" href="en/" hreflang="en">EN</a></li>
+      <li><a class="lang" href="en/" hreflang="en" aria-label="English">EN</a></li>
     </ul>
   </div>
 </header>
@@ -212,6 +214,16 @@
     <div class="case">
       <div class="meta"><b>Inkomstförsäkring för företagare</b>Upphandling och placering, SMÅA. 2012 till 2013.</div>
       <p>Jag handlade upp och placerade en inkomstförsäkring för medlemmarna i SMÅA, a-kassan för företagare. Försäkringen låg ovanpå a-kassan och var en av Sveriges största gruppförsäkringar. Flera hade försökt i många år utan att få en sådan lösning på plats.</p>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="offers" aria-labelledby="offers-heading">
+  <div class="wrap">
+    <h2 id="offers-heading">Erbjudanden</h2>
+    <div class="reads">
+      <a href="/saljmaskinen/">Säljmaskinen<span>Boka fler säljmöten.</span></a>
+      <a href="/investerarmagneten/">Investerarmagneten<span>Förbered din nästa kapitalrunda.</span></a>
     </div>
   </div>
 </section>

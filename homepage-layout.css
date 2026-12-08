@@ -41,3 +41,9 @@ main > .hero h1 .kicker {
     padding-top: 12px;
   }
 }
+
+/* Booking actions use the same capsule shape on both homepages. */
+.hero .btn:not(.ghost),
+:is(#kontakt, #contact) .btn:not(.ghost) {
+  border-radius: 999px;
+}

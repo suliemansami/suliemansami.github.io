@@ -1,30 +1,65 @@
-/* One booking action, styled consistently wherever it takes over. */
+/* The booking action uses the site's neutral tones and a capsule silhouette. */
 html body [data-booking-primary],
 html body a[data-booking-follow]:any-link,
 :is(header .nav ul, header .site-nav) a[data-booking-follow]:any-link {
   box-sizing: border-box;
-  background: #ff3b30 !important;
   color: #0b0e14 !important;
-  border: 2px solid #0b0e14;
   border-radius: 999px;
   font-weight: 600;
   text-decoration: none !important;
 }
 
-html body [data-booking-primary]:hover,
-html body a[data-booking-follow]:hover {
-  background: #ff6258 !important;
+html body [data-booking-primary] {
+  background: #ecebe6 !important;
+  border: 0;
+  min-height: 48px !important;
+  padding-inline: 24px !important;
+}
+
+html body [data-booking-primary]:hover {
+  background: #fff !important;
+}
+
+html body [data-booking-primary]:active {
+  background: #e2dfd6 !important;
 }
 
 html body [data-booking-primary]:focus-visible,
 html body a[data-booking-follow]:focus-visible {
   outline: 2px solid #ecebe6;
-  outline-offset: 3px;
-  box-shadow: 0 0 0 6px #0b0e14;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px #0b0e14;
+}
+
+html body a[data-booking-follow]:any-link,
+:is(header .nav ul, header .site-nav) a[data-booking-follow]:any-link {
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
 }
 
 html body a[data-booking-follow]:not(:focus-visible) {
   box-shadow: none;
+}
+
+/* Inset the visible capsule to keep a generous tap area around it. */
+html body a[data-booking-follow]::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  z-index: -1;
+  background: #ecebe6;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+html body a[data-booking-follow]:hover::before {
+  background: #fff;
+}
+
+html body a[data-booking-follow]:active::before {
+  background: #e2dfd6;
 }
 
 :is(header .nav ul, header .site-nav) a[data-booking-follow] {
@@ -32,10 +67,10 @@ html body a[data-booking-follow]:not(:focus-visible) {
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  padding: 8px 16px;
+  padding: 8px 18px;
   line-height: 1.3;
   white-space: nowrap;
-  /* This control is already inside the fixed header above the scroll padding. */
+  /* This control is inside the fixed header above the scroll padding. */
   scroll-margin-block-start: -100px;
 }
 
@@ -48,24 +83,34 @@ html body a[data-booking-follow]::after {
   display: none !important;
 }
 
-html body > a[data-booking-follow] {
+html body > a[data-booking-follow]:any-link {
+  --side-start: max(16px, env(safe-area-inset-left, 0px));
+  --side-end: max(16px, env(safe-area-inset-right, 0px));
   position: fixed;
-  inset-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  inset-inline: var(--side-start) var(--side-end);
   inset-block-end: max(12px, env(safe-area-inset-bottom, 0px));
   z-index: 49;
   display: flex;
   align-items: center;
   justify-content: center;
-  max-width: 22rem;
-  min-height: 52px;
+  width: max-content;
+  max-width: calc(100% - var(--side-start) - var(--side-end));
+  min-height: 48px;
   margin-inline: auto;
-  padding: 10px 24px;
-  font: 600 1rem/1.3 Inter, system-ui, sans-serif;
+  padding: 8px 23px;
+  font: 600 0.9375rem/1.3 Inter, system-ui, sans-serif;
   text-align: center;
 }
 
-html body > a[data-booking-follow]:not(:focus-visible) {
-  box-shadow: 0 4px 20px rgb(11 14 20 / 24%);
+html body > a[data-booking-follow]::before {
+  border-color: #7b7d84;
+  box-shadow: 0 2px 8px rgb(11 14 20 / 16%);
+}
+
+@media (forced-colors: active) {
+  html body a[data-booking-follow]::before {
+    border-color: ButtonText;
+  }
 }
 
 html.booking-follow-mobile {

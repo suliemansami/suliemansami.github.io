@@ -35,6 +35,8 @@ html body a[data-booking-follow]:not(:focus-visible) {
   padding: 8px 16px;
   line-height: 1.3;
   white-space: nowrap;
+  /* This control is already inside the fixed header above the scroll padding. */
+  scroll-margin-block-start: -100px;
 }
 
 html body a[data-booking-follow]::after {

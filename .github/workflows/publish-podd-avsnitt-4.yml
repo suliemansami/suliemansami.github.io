@@ -1,0 +1,64 @@
+name: Publicera poddavsnitt 4
+
+on:
+  schedule:
+    # 11 december 2026 kl. 15.30 svensk tid.
+    - cron: '30 14 11 12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Kontrollera och applicera avsnittet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == schedule && "$(TZ=Europe/Stockholm date +%F)" != 2026-12-11 ]]; then
+            exit 0
+          fi
+          episode=podd/avsnitt-4-produkten-ar-sallan-problemet/index.html
+          if [[ ! -f "$episode" ]]; then
+            gh api "repos/$GITHUB_REPOSITORY/releases/474079436" --jq '.draft' | grep -Fx true
+            patch_file="$RUNNER_TEMP/podd-avsnitt-4.patch"
+            gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/851481282" > "$patch_file"
+            echo "792345ad383afe60a9c5d20dd286bdd790d954afebf3c3b17983f03c9f9f77d5  $patch_file" | sha256sum --check
+            git apply --3way --index "$patch_file"
+            git diff --cached --check
+            python3 -c 'from xml.etree import ElementTree as E; feed=E.parse("podd/feed.xml"); assert len([item for item in feed.findall("./channel/item") if item.findtext("guid") == "samisulieman-podd-4"]) == 1; E.parse("sitemap.xml")'
+            test -s "$episode"
+            if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+              echo "Provkörning klar. Ingen ändring pushas."
+              exit 0
+            fi
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publicera poddavsnitt 4 om affärsmodellen"
+            git push origin HEAD:main
+          elif [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            exit 0
+          fi
+
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in {1..20}; do
+            if curl -fsS "https://samisulieman.se/podd/avsnitt-4-produkten-ar-sallan-problemet/?verifiering=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/podd-sida.html" &&
+              curl -fsS "https://samisulieman.se/podd/feed.xml?verifiering=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/podd-feed.xml" &&
+              curl -fsS "https://samisulieman.se/podd/media/sami-sulieman-podd-avsnitt-4.mp3?verifiering=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/podd-ljud.mp3" &&
+              grep -Fq samisulieman-podd-4 "$RUNNER_TEMP/podd-feed.xml" &&
+              [[ "$(wc -c < "$RUNNER_TEMP/podd-ljud.mp3")" -eq 2226199 ]]; then
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "Kunde inte verifiera avsnittssidan, ljudet och poddflödet."
+          exit 1

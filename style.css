@@ -102,3 +102,7 @@ footer a{color:var(--muted);display:inline-block;padding:12px 0}
   h2{margin-bottom:40px}
   .case{grid-template-columns:1fr;padding:28px 0}
 }
+
+.lede a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.lede a:hover{color:inherit;opacity:.8}
+footer div a{color:inherit;display:inline;padding:0;text-decoration:underline;text-underline-offset:3px}

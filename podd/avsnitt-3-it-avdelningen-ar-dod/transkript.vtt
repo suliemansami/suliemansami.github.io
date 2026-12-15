@@ -1,0 +1,303 @@
+WEBVTT
+Kind: captions
+Language: sv
+
+1
+00:00:00.030 --> 00:00:03.600
+<v Programledare>Det här är podden med Sami Sulieman, entreprenör och rådgivare i Malmö.
+
+2
+00:00:03.600 --> 00:00:07.240
+Innan vi börjar vill jag säga att avsnittet är gjort med AI.
+
+3
+00:00:07.680 --> 00:00:11.120
+Samis röst är en AI-kopia, gjord med hans tillstånd.
+
+4
+00:00:11.120 --> 00:00:13.940
+Samtalet bygger på hans egen artikel.
+
+5
+00:00:14.420 --> 00:00:18.000
+<v Programledare>Sami, rubriken på din artikel är att IT-avdelningen är död.
+
+6
+00:00:18.000 --> 00:00:19.800
+Det är ganska hårt.
+
+7
+00:00:19.800 --> 00:00:21.540
+Menar du det?
+
+8
+00:00:21.540 --> 00:00:23.080
+<v Sami Sulieman>Jag menar det.
+
+9
+00:00:23.080 --> 00:00:28.040
+Tech som en egen avdelning, isolerad från affären, har spelat ut sin roll.
+
+10
+00:00:28.550 --> 00:00:29.920
+Teknik finns i allt nu.
+
+11
+00:00:29.920 --> 00:00:32.840
+Men de flesta organisationer är inte byggda för det.
+
+12
+00:00:32.840 --> 00:00:35.020
+<v Programledare>Hur märks det i praktiken?
+
+13
+00:00:35.020 --> 00:00:38.640
+<v Sami Sulieman>Marknad vill ha automatiserade kampanjflöden.
+
+14
+00:00:38.640 --> 00:00:41.960
+HR vill ha datadrivna verktyg för rekrytering.
+
+15
+00:00:41.960 --> 00:00:44.680
+Sälj vill ha AI i prospekteringen.
+
+16
+00:00:44.680 --> 00:00:46.000
+Alla vill bygga.
+
+17
+00:00:46.000 --> 00:00:48.820
+Och alla står i samma kö hos tech-avdelningen.
+
+18
+00:00:48.820 --> 00:00:50.240
+<v Programledare>Vad händer då?
+
+19
+00:00:50.240 --> 00:00:51.740
+<v Sami Sulieman>Tre saker.
+
+20
+00:00:51.740 --> 00:00:52.310
+Ett.
+
+21
+00:00:52.320 --> 00:00:54.500
+Tech blir en flaskhals.
+
+22
+00:00:54.500 --> 00:00:54.930
+Två.
+
+23
+00:00:54.940 --> 00:00:58.500
+Avdelningarna börjar bygga egna system vid sidan av.
+
+24
+00:00:58.500 --> 00:00:58.920
+Tre.
+
+25
+00:00:58.930 --> 00:01:02.440
+Relationen blir en konflikt i stället för ett samarbete.
+
+26
+00:01:02.440 --> 00:01:04.440
+Det är inte en teknikfråga.
+
+27
+00:01:04.440 --> 00:01:06.460
+Det är en organisationsfråga.
+
+28
+00:01:06.460 --> 00:01:08.460
+<v Programledare>Så vad är alternativet?
+
+29
+00:01:08.460 --> 00:01:11.500
+<v Sami Sulieman>Kompetensen flyttar ut i verksamheten.
+
+30
+00:01:11.500 --> 00:01:14.740
+Varje affärsområde äger sina egna teknikfrågor.
+
+31
+00:01:14.740 --> 00:01:17.840
+Förstår dem, prioriterar dem, driver dem.
+
+32
+00:01:17.840 --> 00:01:21.220
+Centralt finns arkitektur, säkerhet och plattform.
+
+33
+00:01:21.220 --> 00:01:23.400
+Tech ska vara infrastrukturen.
+
+34
+00:01:23.990 --> 00:01:25.140
+Inte bromsen.
+
+35
+00:01:25.140 --> 00:01:28.000
+Infrastrukturen, inte bromsen.
+
+36
+00:01:28.000 --> 00:01:30.380
+<v Programledare>Finns det någon som redan jobbar så?
+
+37
+00:01:30.380 --> 00:01:33.460
+<v Sami Sulieman>Spotify är det tydligaste exemplet.
+
+38
+00:01:33.460 --> 00:01:37.060
+Små team som äger produkt, teknik och resultat.
+
+39
+00:01:37.060 --> 00:01:40.740
+Inget team behöver vänta på tech-avdelningen för att göra en ändring.
+
+40
+00:01:40.740 --> 00:01:42.820
+Och det händer i offentlig sektor också.
+
+41
+00:01:43.690 --> 00:01:49.820
+Bolagsverket bygger nya digitala tjänster i gemensamma team där verksamhet och tekniker sitter ihop.
+
+42
+00:01:49.820 --> 00:01:51.760
+<v Programledare>Har du sett effekten själv?
+
+43
+00:01:51.760 --> 00:01:52.660
+<v Sami Sulieman>Ja.
+
+44
+00:01:52.660 --> 00:02:00.860
+Ett svenskt industribolag jag jobbade med anställde en egen tech lead i varje affärsområde, med ansvar för automation och förbättringar.
+
+45
+00:02:00.860 --> 00:02:03.700
+De införde förändringar fyra gånger snabbare.
+
+46
+00:02:03.700 --> 00:02:04.980
+Fyra gånger.
+
+47
+00:02:04.980 --> 00:02:07.220
+<v Programledare>Vad driver den här förändringen?
+
+48
+00:02:07.220 --> 00:02:08.760
+<v Sami Sulieman>Fem saker.
+
+49
+00:02:08.760 --> 00:02:09.290
+Ett.
+
+50
+00:02:09.300 --> 00:02:13.880
+Produktteam som äger ett mål, med tekniken inne i teamet.
+
+51
+00:02:13.880 --> 00:02:14.280
+Två.
+
+52
+00:02:14.290 --> 00:02:19.680
+Verktyg utan kod, så att verksamheten bygger själv i stället för att vänta i en kö.
+
+53
+00:02:19.680 --> 00:02:20.500
+Tre.
+
+54
+00:02:20.500 --> 00:02:21.580
+Data.
+
+55
+00:02:21.580 --> 00:02:24.780
+Varje team måste kunna läsa sina egna siffror.
+
+56
+00:02:24.780 --> 00:02:25.470
+Fyra.
+
+57
+00:02:25.480 --> 00:02:27.240
+Snabba tester.
+
+58
+00:02:27.240 --> 00:02:29.580
+Pröva, misslyckas, lära.
+
+59
+00:02:29.580 --> 00:02:31.740
+Det kräver teknik nära kunden.
+
+60
+00:02:31.740 --> 00:02:32.190
+Fem.
+
+61
+00:02:32.200 --> 00:02:38.380
+Säkerhet och regelefterlevnad som plattform, så att alla kan bygga snabbt och säkert.
+
+62
+00:02:38.790 --> 00:02:40.940
+<v Programledare>Vem äger frågan i ett bolag?
+
+63
+00:02:40.940 --> 00:02:42.300
+<v Sami Sulieman>Ledningen.
+
+64
+00:02:42.300 --> 00:02:44.640
+Det här är en ledarskapsfråga.
+
+65
+00:02:44.640 --> 00:02:49.340
+En ledning som fortfarande ser tech som en kostnad bromsar sitt eget bolag.
+
+66
+00:02:49.340 --> 00:02:51.600
+Se teknik som affärsstrategi.
+
+67
+00:02:51.600 --> 00:02:54.800
+Ge varje chef ansvar för sina teknikfrågor.
+
+68
+00:02:54.800 --> 00:02:58.700
+Och bygg en gemensam plattform som alla kan bygga på.
+
+69
+00:02:58.700 --> 00:03:00.280
+<v Programledare>Sista frågan.
+
+70
+00:03:00.280 --> 00:03:02.340
+Vad ska en vd fråga sig själv i morgon?
+
+71
+00:03:03.290 --> 00:03:04.900
+<v Sami Sulieman>En enda sak.
+
+72
+00:03:04.900 --> 00:03:11.220
+Om all teknisk kompetens sitter på tech-avdelningen, hur länge dröjer det innan en snabbare konkurrent kör om dig?
+
+73
+00:03:11.220 --> 00:03:12.580
+<v Programledare>Tack Sami.
+
+74
+00:03:12.580 --> 00:03:14.490
+Hela artikeln finns på samisulieman.org.
+
+75
+00:03:16.100 --> 00:03:18.000
+Och mer om Sami finns på samisulieman.se.

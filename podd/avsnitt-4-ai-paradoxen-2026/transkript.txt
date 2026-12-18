@@ -1,0 +1,35 @@
+Programledare: Det här är podden med Sami Sulieman, entreprenör och rådgivare i Malmö. Innan vi börjar vill jag säga att avsnittet är gjort med AI. Samis röst är en AI-kopia, gjord med hans tillstånd. Samtalet bygger på hans uppdaterade artikel om AI-paradoxen.
+
+Programledare: Sami, du har pratat om AI-paradoxen förut. Vad har hänt sedan sist?
+
+Sami Sulieman: Vi har fått bättre siffror. De stöder min tes, men de ändrar också bilden. Förut pratade jag mest om att få har en strategi. Nu ser jag att det är tre olika frågor. Har du en strategi? Har du byggt det som krävs för att genomföra den? Och kan du visa att det ger affärsvärde? De flesta blandar ihop dem. Det är där paradoxen sitter.
+
+Programledare: Börja med strategin.
+
+Sami Sulieman: KPMG frågade drygt tjugohundra chefer i större bolag i början av året. Nittiofem procent sa att de har en AI-strategi. Ett år tidigare frågade IFS över sjutton hundra beslutsfattare i industrin om de har en tydlig strategi. Femtiotre procent sa nej. Det är olika urval och olika frågor, så jämför dem inte rakt av. Men de visar samma sak. Att ha en strategi på papper är inte samma sak som att ha en tydlig riktning.
+
+Programledare: Och genomförandet?
+
+Sami Sulieman: Där tunnas det ut. IFS mätte det i höstas bland drygt tjugotvåhundra personer. Bara elva procent hade kontrollerat att AI-resultaten håller i processer där ett fel kostar. Fyra procent krävde att en människa godkänner AI-stödda beslut. Det är grunden jag pratar om. Kontrollerna, datan och rutinerna runt verktyget. Strategin kan vara klar och grunden ändå saknas.
+
+Programledare: Och värdet då?
+
+Sami Sulieman: Där är glappet störst. I KPMG:s undersökning ser sextiofyra procent betydande affärsnytta. Det är mycket. Men bara åtta procent kan redovisa en etablerad avkastning. McKinsey ser samma bild. Åttio procent säger att AI gör dem själva mer produktiva. Trettiosju procent ser någon påverkan på rörelseresultatet. Och sex procent ligger i toppen, de som får minst fem procent av resultatet från AI. Många ser alltså nytta. Få kan visa att den håller.
+
+Programledare: Går det att lita på de här siffrorna?
+
+Sami Sulieman: De är de bästa vi har, men de är enkätsvar. Ingen har reviderat dem. Flera kommer dessutom från bolag som säljer programvara eller rådgivning, och det gör jag också. Läs dem som en riktning, inte som ett facit. Riktningen är densamma i alla.
+
+Programledare: Vad ska ett bolag göra med det?
+
+Sami Sulieman: Ställa tre frågor, i den ordningen. Ett. Kan du skriva på en sida vad AI ska göra för affären, och när? Det är strategin. Två. Vet du vad som händer när AI har fel, och vem som kontrollerar? Det är genomförandet. Tre. Kan du peka på en siffra i resultaträkningen som har flyttat sig? Det är affärsvärdet. Svarar du ja på ett men nej på tre, då har du en strategi. Du har inte ett resultat.
+
+Programledare: Vad är risken om man hoppar över grunden?
+
+Sami Sulieman: Att nyttan kommer tidigt och sedan inte håller. IFS undersökning från 2025 visar att många redan ser bättre avkastning än väntat. Det kan stämma. Men tidig nytta är inte samma sak som bestående nytta. Ta de snabba vinsterna. Men bygg grunden samtidigt.
+
+Programledare: Sista ordet?
+
+Sami Sulieman: Att köpa AI är enkelt. Att göra det till affärsvärde som håller är jobbet.
+
+Programledare: Tack Sami. Den uppdaterade artikeln finns på samisulieman.org, och mer om Sami finns på samisulieman.se. Det tidigare avsnittet om AI-paradoxen ligger kvar.

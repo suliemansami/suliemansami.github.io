@@ -1,0 +1,283 @@
+WEBVTT
+Kind: captions
+Language: sv
+
+1
+00:00:00.030 --> 00:00:04.080
+<v Programledare>Det här är podden med Sami Sulieman, entreprenör och rådgivare i Malmö.
+
+2
+00:00:04.080 --> 00:00:07.760
+Innan vi börjar vill jag säga att avsnittet är gjort med AI.
+
+3
+00:00:07.760 --> 00:00:11.580
+Samis röst är en AI-kopia, gjord med hans tillstånd.
+
+4
+00:00:11.580 --> 00:00:15.177
+Samtalet bygger på hans uppdaterade artikel om AI-paradoxen.
+
+5
+00:00:15.789 --> 00:00:18.969
+<v Programledare>Sami, du har pratat om AI-paradoxen förut.
+
+6
+00:00:18.969 --> 00:00:20.803
+Vad har hänt sedan sist?
+
+7
+00:00:21.464 --> 00:00:23.124
+<v Sami Sulieman>Vi har fått bättre siffror.
+
+8
+00:00:23.124 --> 00:00:27.004
+De stöder min tes, men de ändrar också bilden.
+
+9
+00:00:27.004 --> 00:00:30.094
+Förut pratade jag mest om att få har en strategi.
+
+10
+00:00:30.094 --> 00:00:32.474
+Nu ser jag att det är tre olika frågor.
+
+11
+00:00:32.474 --> 00:00:33.834
+Har du en strategi?
+
+12
+00:00:33.834 --> 00:00:36.524
+Har du byggt det som krävs för att genomföra den?
+
+13
+00:00:36.524 --> 00:00:39.154
+Och kan du visa att det ger affärsvärde?
+
+14
+00:00:39.154 --> 00:00:40.954
+De flesta blandar ihop dem.
+
+15
+00:00:40.954 --> 00:00:42.776
+Det är där paradoxen sitter.
+
+16
+00:00:43.416 --> 00:00:44.717
+<v Programledare>Börja med strategin.
+
+17
+00:00:45.258 --> 00:00:50.208
+<v Sami Sulieman>KPMG frågade drygt tjugohundra chefer i större bolag i början av året.
+
+18
+00:00:50.208 --> 00:00:53.628
+Nittiofem procent sa att de har en AI-strategi.
+
+19
+00:00:53.628 --> 00:01:00.238
+Ett år tidigare frågade IFS över sjutton hundra beslutsfattare i industrin om de har en tydlig strategi.
+
+20
+00:01:00.238 --> 00:01:02.408
+Femtiotre procent sa nej.
+
+21
+00:01:02.408 --> 00:01:06.778
+Det är olika urval och olika frågor, så jämför dem inte rakt av.
+
+22
+00:01:06.778 --> 00:01:08.668
+Men de visar samma sak.
+
+23
+00:01:08.668 --> 00:01:13.418
+Att ha en strategi på papper är inte samma sak som att ha en tydlig riktning.
+
+24
+00:01:13.972 --> 00:01:15.102
+<v Programledare>Och genomförandet?
+
+25
+00:01:15.759 --> 00:01:17.019
+<v Sami Sulieman>Där tunnas det ut.
+
+26
+00:01:17.019 --> 00:01:21.349
+IFS mätte det i höstas bland drygt tjugotvåhundra personer.
+
+27
+00:01:21.349 --> 00:01:27.709
+Bara elva procent hade kontrollerat att AI-resultaten håller i processer där ett fel kostar.
+
+28
+00:01:27.709 --> 00:01:31.489
+Fyra procent krävde att en människa godkänner AI-stödda beslut.
+
+29
+00:01:31.489 --> 00:01:33.609
+Det är grunden jag pratar om.
+
+30
+00:01:33.609 --> 00:01:37.179
+Kontrollerna, datan och rutinerna runt verktyget.
+
+31
+00:01:37.179 --> 00:01:40.719
+Strategin kan vara klar och grunden ändå saknas.
+
+32
+00:01:41.220 --> 00:01:42.031
+<v Programledare>Och värdet då?
+
+33
+00:01:42.679 --> 00:01:44.429
+<v Sami Sulieman>Där är glappet störst.
+
+34
+00:01:44.429 --> 00:01:49.159
+I KPMG:s undersökning ser sextiofyra procent betydande affärsnytta.
+
+35
+00:01:49.159 --> 00:01:50.139
+Det är mycket.
+
+36
+00:01:50.139 --> 00:01:54.419
+Men bara åtta procent kan redovisa en etablerad avkastning.
+
+37
+00:01:54.419 --> 00:01:56.339
+McKinsey ser samma bild.
+
+38
+00:01:56.339 --> 00:02:00.089
+Åttio procent säger att AI gör dem själva mer produktiva.
+
+39
+00:02:00.089 --> 00:02:03.599
+Trettiosju procent ser någon påverkan på rörelseresultatet.
+
+40
+00:02:03.599 --> 00:02:09.389
+Och sex procent ligger i toppen, de som får minst fem procent av resultatet från AI.
+
+41
+00:02:09.389 --> 00:02:11.189
+Många ser alltså nytta.
+
+42
+00:02:11.189 --> 00:02:13.015
+Få kan visa att den håller.
+
+43
+00:02:13.658 --> 00:02:15.365
+<v Programledare>Går det att lita på de här siffrorna?
+
+44
+00:02:15.949 --> 00:02:18.899
+<v Sami Sulieman>De är de bästa vi har, men de är enkätsvar.
+
+45
+00:02:18.899 --> 00:02:20.579
+Ingen har reviderat dem.
+
+46
+00:02:20.579 --> 00:02:25.919
+Flera kommer dessutom från bolag som säljer programvara eller rådgivning, och det gör jag också.
+
+47
+00:02:25.919 --> 00:02:28.719
+Läs dem som en riktning, inte som ett facit.
+
+48
+00:02:28.719 --> 00:02:30.925
+Riktningen är densamma i alla.
+
+49
+00:02:31.480 --> 00:02:32.994
+<v Programledare>Vad ska ett bolag göra med det?
+
+50
+00:02:33.545 --> 00:02:36.005
+<v Sami Sulieman>Ställa tre frågor, i den ordningen.
+
+51
+00:02:36.005 --> 00:02:41.335
+Ett. Kan du skriva på en sida vad AI ska göra för affären, och när?
+
+52
+00:02:41.335 --> 00:02:42.695
+Det är strategin.
+
+53
+00:02:42.695 --> 00:02:47.445
+Två. Vet du vad som händer när AI har fel, och vem som kontrollerar?
+
+54
+00:02:47.445 --> 00:02:49.235
+Det är genomförandet.
+
+55
+00:02:49.235 --> 00:02:54.155
+Tre. Kan du peka på en siffra i resultaträkningen som har flyttat sig?
+
+56
+00:02:54.155 --> 00:02:55.915
+Det är affärsvärdet.
+
+57
+00:02:55.915 --> 00:03:00.095
+Svarar du ja på ett men nej på tre, då har du en strategi.
+
+58
+00:03:00.095 --> 00:03:02.153
+Du har inte ett resultat.
+
+59
+00:03:02.698 --> 00:03:04.725
+<v Programledare>Vad är risken om man hoppar över grunden?
+
+60
+00:03:05.305 --> 00:03:08.145
+<v Sami Sulieman>Att nyttan kommer tidigt och sedan inte håller.
+
+61
+00:03:08.145 --> 00:03:14.215
+IFS undersökning från 2025 visar att många redan ser bättre avkastning än väntat.
+
+62
+00:03:14.215 --> 00:03:15.395
+Det kan stämma.
+
+63
+00:03:15.395 --> 00:03:19.035
+Men tidig nytta är inte samma sak som bestående nytta.
+
+64
+00:03:19.035 --> 00:03:20.605
+Ta de snabba vinsterna.
+
+65
+00:03:20.605 --> 00:03:22.628
+Men bygg grunden samtidigt.
+
+66
+00:03:23.219 --> 00:03:24.157
+<v Programledare>Sista ordet?
+
+67
+00:03:24.757 --> 00:03:26.777
+<v Sami Sulieman>Att köpa AI är enkelt.
+
+68
+00:03:26.777 --> 00:03:30.005
+Att göra det till affärsvärde som håller är jobbet.
+
+69
+00:03:30.684 --> 00:03:37.984
+<v Programledare>Tack Sami. Den uppdaterade artikeln finns på samisulieman.org, och mer om Sami finns på samisulieman.se.
+
+70
+00:03:37.984 --> 00:03:41.159
+Det tidigare avsnittet om AI-paradoxen ligger kvar.

@@ -231,8 +231,10 @@ f.addEventListener('submit',function(ev){
   if(hp&&hp.value){location.href=tack;return;}
   b.disabled=true;
   var d=new FormData(f);d.delete('webbplats');
-  fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){location.href=tack;})
-  .catch(function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
+  var fail=function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';};
+  fetch(f.action,{method:'POST',body:d}).then(function(r){
+    return r.json().then(function(j){return r.ok&&j&&j.success===true;},function(){return false;});
+  }).then(function(ok){if(ok){location.href=tack;}else{fail();}}).catch(fail);
 });
 f.addEventListener('input',function(){e.textContent='';});
 })();

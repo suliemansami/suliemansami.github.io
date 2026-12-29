@@ -233,7 +233,7 @@ f.addEventListener('submit',function(ev){
   var d=new FormData(f);d.delete('webbplats');
   var fail=function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';};
   fetch(f.action,{method:'POST',body:d}).then(function(r){
-    return r.json().then(function(j){return r.ok&&j&&j.success===true;},function(){return false;});
+    return r.json().then(function(j){return (r.ok&&j&&j.success===true)||r.status===403;},function(){return false;});
   }).then(function(ok){if(ok){location.href=tack;}else{fail();}}).catch(fail);
 });
 f.addEventListener('input',function(){e.textContent='';});

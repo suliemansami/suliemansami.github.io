@@ -92,9 +92,12 @@ ev.preventDefault();
 if(!m.checkValidity()){document.getElementById('mailbox').hidden=false;e.textContent='Skriv in mejladressen du angav för analysen.';m.focus();return;}
 document.getElementById('kk').value=[].map.call(f.querySelectorAll('.opts input[type=checkbox]:checked'),function(c){return c.value}).join(', ');
 var b=f.querySelector('button');b.disabled=true;
-fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){
+var fail=function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';};
+fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){
+return r.json().then(function(j){return r.ok&&j&&j.success===true;},function(){return false;});
+}).then(function(ok){if(!ok){fail();return;}
 f.innerHTML='<p class="ok" role="status">Tack. Nu blir analysen byggd på dina siffror. Den kommer inom två arbetsdagar.</p>';
-}).catch(function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
+}).catch(fail);
 });
 })();
 </script>

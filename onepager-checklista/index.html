@@ -46,8 +46,6 @@
 .form input::placeholder{color:#8d9099;opacity:1}
 .form input:hover{border-color:#a2a6af}
 .form input:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
-.form .ml-form-recaptcha{margin:4px 0 24px;min-height:78px}
-.form .ml-form-recaptcha .g-recaptcha{transform-origin:0 0}
 .form .ml-form-embedSubmit{margin:0}
 .form button.primary{display:block;width:100%;height:56px;padding:0 24px;font:inherit;font-size:1.0625rem;font-weight:600;letter-spacing:-.005em;background:var(--gold);color:var(--ink);border:0;border-radius:10px;cursor:pointer;transition:background .15s}
 .form button.primary:hover{background:var(--gold-hi)}
@@ -60,6 +58,7 @@
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
 .form .ml-error input{border-color:var(--gold);border-width:2px}
 .form .ml-error label{color:var(--gold)}
+.err{color:var(--gold-hi);font-size:.9375rem;margin:0 0 12px}.err:empty{display:none}
 .legal{font-size:.875rem;line-height:1.55;color:var(--on-dark-3);margin:18px 0 0}
 .legal a{color:var(--on-dark-2)}
 .ml-form-successBody{display:none}
@@ -156,30 +155,25 @@
           <div class="ml-form-embedBody">
             <h2>Hämta checklistan</h2>
             <p class="sub">PDF, sex sidor. Du får den direkt.</p>
-            <form class="form ml-block-form" id="dl-form" action="https://assets.mailerlite.com/jsonp/2180691/forms/205845225096086606/subscribe" data-code="" method="post">
+            <form class="form ml-block-form" id="dl-form" action="https://assets.mailerlite.com/jsonp/2180691/forms/205845225096086606/subscribe" method="post" novalidate>
               <div class="f ml-form-fieldRow">
                 <div class="ml-field-group ml-field-name ml-validate-required">
                   <label for="dl-name">Namn</label>
-                  <input id="dl-name" aria-label="Namn" aria-required="true" type="text" class="form-control" data-inputmask="" name="fields[name]" placeholder="Ditt namn" autocomplete="name">
+                  <input id="dl-name" aria-label="Namn" required type="text" class="form-control" data-inputmask="" name="fields[name]" placeholder="Ditt namn" autocomplete="name">
                 </div>
               </div>
               <div class="f ml-form-fieldRow ml-last-item">
                 <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
                   <label for="dl-email">E-post</label>
-                  <input id="dl-email" aria-label="E-post" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="namn@bolag.se" autocomplete="email">
+                  <input id="dl-email" aria-label="E-post" required type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="namn@bolag.se" autocomplete="email">
                 </div>
               </div>
-              <div class="ml-form-recaptcha ml-validate-required">
-                <script src="https://www.google.com/recaptcha/api.js"></script>
-                <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD" data-theme="dark"></div>
-              </div>
               <input type="hidden" name="ml-submit" value="1">
-              <div class="ml-form-embedSubmit">
-                <button type="submit" class="primary" data-action-capsule data-action-tone="light" id="dl-btn">Hämta checklistan</button>
-                <button disabled="disabled" style="display:none" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Skickar</span></button>
-              </div>
+              <p class="err" id="dl-err" role="alert"></p>
+              <button type="submit" class="primary" data-action-capsule data-action-tone="light" id="dl-btn">Hämta checklistan</button>
               <input type="hidden" name="anticsrf" value="true">
-              <p class="legal">Jag sparar namn och e-post i MailerLite för att ge dig checklistan. Uppgifterna säljs aldrig vidare. Vill du att jag tar bort dem, skriv till <a href="mailto:sami@karmaninvest.se">sami@karmaninvest.se</a>.</p>
+              <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Lämna tomt<input type="text" name="webbplats" tabindex="-1" autocomplete="off"></label></div>
+              <p class="legal">Jag sparar namn och e-post i MailerLite för att ge dig checklistan. Jag säljer aldrig dina uppgifter. Vill du att jag tar bort dem, skriv till <a href="mailto:sami@karmaninvest.se">sami@karmaninvest.se</a>. Mer finns under <a href="/integritet/">Integritet och kakor</a>.</p>
             </form>
           </div>
           <div class="ml-form-successBody row-success" style="display:none">
@@ -226,26 +220,22 @@
 </footer>
 
 <script>
-function ml_webform_success_49440493() {
-  try { window.top.location.href = "https://samisulieman.se/onepager-checklista/tack/"; }
-  catch (e) { window.location.href = "https://samisulieman.se/onepager-checklista/tack/"; }
-}
-</script>
-<script>
-(function () {
-  var w = document.querySelector('.ml-form-recaptcha');
-  var g = w && w.querySelector('.g-recaptcha');
-  if (!g) return;
-  function fit() {
-    var s = Math.min(1, w.clientWidth / 304);
-    g.style.transform = s < 1 ? 'scale(' + s + ')' : '';
-    w.style.height = s < 1 ? (78 * s) + 'px' : '';
-  }
-  fit();
-  window.addEventListener('resize', fit);
+(function(){
+var f=document.getElementById('dl-form'),e=document.getElementById('dl-err'),b=document.getElementById('dl-btn');
+var tack='/onepager-checklista/tack/';
+f.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var bad=[].filter.call(f.querySelectorAll('input[required]'),function(i){return !i.checkValidity()||!i.value.trim()});
+  if(bad.length){e.textContent='Fyll i namn och en komplett mejladress.';bad[0].focus();return;}
+  var hp=f.querySelector('input[name="webbplats"]');
+  if(hp&&hp.value){location.href=tack;return;}
+  b.disabled=true;
+  var d=new FormData(f);d.delete('webbplats');
+  fetch(f.action,{method:'POST',mode:'no-cors',body:d}).then(function(){location.href=tack;})
+  .catch(function(){b.disabled=false;e.textContent='Något gick fel. Försök igen om en stund.';});
+});
+f.addEventListener('input',function(){e.textContent='';});
 })();
 </script>
-<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"></script>
-<script>fetch("https://assets.mailerlite.com/jsonp/2180691/forms/205845225096086606/takel")</script>
 </body>
 </html>

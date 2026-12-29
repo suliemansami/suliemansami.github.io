@@ -192,13 +192,13 @@
   var CSS = '.ssr{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;box-sizing:border-box;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#1f1f1f;color:#fff;font:400 14px/1.4 Inter,system-ui,sans-serif;text-align:left}' +
     '.ssr .ssi{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}' +
     '.ssr p{margin:0;flex:1 1 160px;color:inherit;font:inherit;max-width:none}.ssr a{color:inherit;text-decoration:underline}' +
-    '.ssr .ssk{display:flex;gap:8px;align-items:center;flex:0 0 auto}' +
+    '.ssr .ssk{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;align-items:center;flex:0 0 auto}' +
     '.ssr button{min-height:40px;padding:8px 16px;border:0;border-radius:8px;background:#fff;color:#1f1f1f;font:600 14px/1.2 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}' +
     '.ssr button.ssl{display:inline;min-height:0;padding:0;margin:0;border-radius:0;background:none;color:#fff;font:inherit;text-decoration:underline}' +
     '.ssr button:focus-visible,.ssr input:focus-visible,.ssr a:focus-visible,.ssf button:focus-visible,.ssf a:focus-visible{outline:3px solid #c9a24a;outline-offset:2px}' +
     '.ssr .ssv{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding:4px 0 2px}.ssr label{display:flex;gap:10px;align-items:center;min-height:40px;margin:0;font:inherit;color:inherit}.ssr input{width:22px;height:22px;margin:0;accent-color:#fff}.ssr [hidden],.ssr button.ssl[hidden]{display:none}' +
     '.ssf{padding:18px 24px 22px;text-align:center;font:400 13px/1.5 Inter,system-ui,sans-serif;color:inherit;opacity:.75}.ssf a,.ssf button{color:inherit;background:none;border:0;padding:6px;margin:0;font:inherit;text-decoration:underline;cursor:pointer}' +
-    '@media(max-width:480px){.ssr{padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-size:13.5px}.ssr .ssi{gap:6px 12px}.ssr button{min-height:38px;padding:8px 12px;font-size:14px}.ssr .ssk{gap:6px}}' +
+    '@media(max-width:480px){.ssr{padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-size:13.5px}.ssr .ssi{gap:6px 12px}.ssr button{min-height:38px;padding:8px 7px;font-size:13px}.ssr .ssk{gap:6px}}' +
     '@media print{.ssr,.ssf{display:none}}';
 
   function el(tag, attr, text) {
@@ -270,8 +270,8 @@
     mer.appendChild(d.createTextNode('.'));
     v.appendChild(mer);
     hantera.addEventListener('click', function () { v.hidden = false; hantera.hidden = true; kryss.stat.focus(); });
-    knapp(T.nej, neka);
     knapp(T.ja, function () { valt(true, true); });
+    knapp(T.nej, neka);
     inre.appendChild(k);
     inre.appendChild(v);
     ruta.appendChild(inre);

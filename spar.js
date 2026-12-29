@@ -12,7 +12,6 @@
     linkedin: '',  /* LinkedIn Insight Tag, partner-id */
     cloudflare: 'fe66849263c849caae2d2d14108e3617' /* besöksräknare utan kakor, fanns redan på fyra sidor */
   };
-  var DAGAR = 365; /* därefter frågar vi igen */
   /* Ett ja gäller bara de tjänster som var igång då. Kommer en ny till frågar vi igen. */
   var IGANG = ['ga4', 'ads', 'meta', 'linkedin'].filter(function (k) { return ID[k]; }).join(' ');
   var en = (document.documentElement.lang || 'sv').slice(0, 2) === 'en';
@@ -176,20 +175,30 @@
   if (ID.meta) tjanster.push('Facebook', 'Instagram');
   if (ID.linkedin) tjanster.push('LinkedIn');
   var T = en ? {
-    rubrik: 'May we measure your visit?',
-    text: 'We want to see which channels work' + (tjanster.length ? ', and show you our ads on ' + lista(tjanster, ' and ') : '') + '. You can change your mind at any time.',
-    mer: 'Read more', ja: 'Yes', nej: 'No', valj: 'Choose', spara: 'Save choices', stat: 'Statistics', ann: 'Ads', installning: 'Cookie settings', integritet: 'Privacy'
+    rubrik: 'Cookies',
+    text: 'We use cookies for statistics' + (tjanster.length ? ' and ads' : '') + '.',
+    valj: 'Choose yourself',
+    mer: 'Read more in our ',
+    lank: 'cookie policy',
+    ja: 'Accept', nej: 'Decline', spara: 'Save my choices', stat: 'Statistics', ann: 'Ads', installning: 'Cookie settings', integritet: 'Privacy'
   } : {
-    rubrik: 'Får vi mäta ditt besök?',
-    text: 'Vi vill se vilka kanaler som fungerar' + (tjanster.length ? ' och kunna visa dig våra annonser på ' + lista(tjanster, ' och ') : '') + '. Du kan ändra dig när du vill.',
-    mer: 'Läs mer', ja: 'Ja', nej: 'Nej', valj: 'Välj själv', spara: 'Spara mina val', stat: 'Statistik', ann: 'Annonser', installning: 'Kakinställningar', integritet: 'Integritet'
+    rubrik: 'Kakor',
+    text: 'Vi använder kakor för statistik' + (tjanster.length ? ' och annonser' : '') + '.',
+    valj: 'Välj själv',
+    mer: 'Läs mer i vår ',
+    lank: 'kakpolicy',
+    ja: 'Acceptera', nej: 'Neka', spara: 'Spara mina val', stat: 'Statistik', ann: 'Annonser', installning: 'Kakinställningar', integritet: 'Integritet'
   };
-  var CSS = '.ssr{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:460px;box-sizing:border-box;padding:16px 18px;background:#fff;color:#14161c;border:1px solid #d9d6ce;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.22);font:400 15px/1.45 Inter,system-ui,sans-serif;text-align:left}' +
-    '.ssr p{margin:0 0 12px;color:inherit;font:inherit;max-width:none}.ssr p.ssh{font-weight:600;margin-bottom:4px}.ssr a{color:inherit;text-decoration:underline}' +
-    '.ssr .ssk{display:flex;flex-wrap:wrap;gap:8px}.ssr button{flex:1 1 0;min-width:92px;min-height:44px;padding:8px 14px;border:1px solid #14161c;border-radius:999px;background:#fff;color:#14161c;font:600 15px/1.2 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}' +
-    '.ssr button:focus-visible,.ssr input:focus-visible,.ssr a:focus-visible,.ssf button:focus-visible,.ssf a:focus-visible{outline:3px solid #b8923f;outline-offset:2px}' +
-    '.ssr label{display:flex;gap:10px;align-items:center;min-height:36px;margin:0;font:inherit;color:inherit}.ssr input{width:20px;height:20px;margin:0;accent-color:#14161c}.ssr [hidden]{display:none}.ssr .ssv{margin-bottom:12px}' +
+  var CSS = '.ssr{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;box-sizing:border-box;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#1f1f1f;color:#fff;font:400 14px/1.4 Inter,system-ui,sans-serif;text-align:left}' +
+    '.ssr .ssi{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}' +
+    '.ssr p{margin:0;flex:1 1 160px;color:inherit;font:inherit;max-width:none}.ssr a{color:inherit;text-decoration:underline}' +
+    '.ssr .ssk{display:flex;gap:8px;align-items:center;flex:0 0 auto}' +
+    '.ssr button{min-height:40px;padding:8px 16px;border:0;border-radius:8px;background:#fff;color:#1f1f1f;font:600 14px/1.2 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}' +
+    '.ssr button.ssl{display:inline;min-height:0;padding:0;margin:0;border-radius:0;background:none;color:#fff;font:inherit;text-decoration:underline}' +
+    '.ssr button:focus-visible,.ssr input:focus-visible,.ssr a:focus-visible,.ssf button:focus-visible,.ssf a:focus-visible{outline:3px solid #c9a24a;outline-offset:2px}' +
+    '.ssr .ssv{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding:4px 0 2px}.ssr label{display:flex;gap:10px;align-items:center;min-height:40px;margin:0;font:inherit;color:inherit}.ssr input{width:22px;height:22px;margin:0;accent-color:#fff}.ssr [hidden],.ssr button.ssl[hidden]{display:none}' +
     '.ssf{padding:18px 24px 22px;text-align:center;font:400 13px/1.5 Inter,system-ui,sans-serif;color:inherit;opacity:.75}.ssf a,.ssf button{color:inherit;background:none;border:0;padding:6px;margin:0;font:inherit;text-decoration:underline;cursor:pointer}' +
+    '@media(max-width:480px){.ssr{padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-size:13.5px}.ssr .ssi{gap:6px 12px}.ssr button{min-height:38px;padding:8px 12px;font-size:14px}.ssr .ssk{gap:6px}}' +
     '@media print{.ssr,.ssf{display:none}}';
 
   function el(tag, attr, text) {
@@ -199,10 +208,11 @@
     return e;
   }
   var ruta;
+  function stang() { if (ruta) { ruta.remove(); ruta = null; } }
   function valt(stat, ann) {
     var tidigare = las('ss_val');
     skriv('ss_val', { stat: stat, ann: ann, t: Date.now(), v: IGANG });
-    if (ruta) { ruta.remove(); ruta = null; }
+    stang();
     if (tidigare && ((tidigare.stat && !stat) || (tidigare.ann && !ann))) {
       stada(stat);
       location.reload(); /* laddade tjänster går inte att stänga av på annat sätt */
@@ -210,6 +220,14 @@
     }
     if (tidigare && (tidigare.stat || tidigare.ann)) { location.reload(); return; }
     anvand({ stat: stat, ann: ann });
+  }
+  /* Neka: inget sparas för gott. Listen göms under det här besöket och frågar igen nästa gång. */
+  function neka() {
+    var tidigare = las('ss_val');
+    glom('ss_val');
+    try { sessionStorage.setItem('ss_neka', '1'); } catch (e) {}
+    stang();
+    if (tidigare && (tidigare.stat || tidigare.ann)) { stada(false); location.reload(); }
   }
   function stada(statKvar) {
     if (!statKvar) glom('ss_kalla');
@@ -225,33 +243,38 @@
     if (ruta) return;
     var nuval = las('ss_val') || {};
     ruta = el('section', { 'class': 'ssr', 'aria-label': T.rubrik });
-    ruta.appendChild(el('p', { 'class': 'ssh' }, T.rubrik));
+    var inre = el('div', { 'class': 'ssi' });
     var p = el('p', {}, T.text + ' ');
-    p.appendChild(el('a', { href: '/integritet/' }, T.mer));
-    ruta.appendChild(p);
-    var v = el('div', { 'class': 'ssv', hidden: '' });
-    var kryss = {};
-    ['stat', 'ann'].forEach(function (k) {
-      if (k === 'ann' && !tjanster.length) return;
-      var l = el('label'), i = el('input', { type: 'checkbox' });
-      i.checked = !!nuval[k];
-      kryss[k] = i;
-      l.appendChild(i);
-      l.appendChild(el('span', {}, T[k]));
-      v.appendChild(l);
-    });
-    ruta.appendChild(v);
+    var hantera = el('button', { type: 'button', 'class': 'ssl' }, T.valj);
+    p.appendChild(hantera);
+    inre.appendChild(p);
     var k = el('div', { 'class': 'ssk' });
     function knapp(text, fn) { var b = el('button', { type: 'button' }, text); b.addEventListener('click', fn); k.appendChild(b); return b; }
+    var v = el('div', { 'class': 'ssv', hidden: '' });
+    var kryss = {};
+    ['stat', 'ann'].forEach(function (nyckel) {
+      if (nyckel === 'ann' && !tjanster.length) return;
+      var l = el('label'), i = el('input', { type: 'checkbox' });
+      i.checked = !!nuval[nyckel];
+      kryss[nyckel] = i;
+      l.appendChild(i);
+      l.appendChild(el('span', {}, T[nyckel]));
+      v.appendChild(l);
+    });
+    var spara = el('button', { type: 'button' }, T.spara);
+    spara.addEventListener('click', function () { valt(kryss.stat.checked, !!(kryss.ann && kryss.ann.checked)); });
+    v.appendChild(spara);
+    var mer = el('span');
+    mer.appendChild(d.createTextNode(T.mer));
+    mer.appendChild(el('a', { href: '/integritet/' }, T.lank));
+    mer.appendChild(d.createTextNode('.'));
+    v.appendChild(mer);
+    hantera.addEventListener('click', function () { v.hidden = false; hantera.hidden = true; kryss.stat.focus(); });
+    knapp(T.nej, neka);
     knapp(T.ja, function () { valt(true, true); });
-    knapp(T.nej, function () { valt(false, false); });
-    if (tjanster.length) {
-      var sista = knapp(T.valj, function () {
-        if (v.hidden) { v.hidden = false; sista.textContent = T.spara; return; }
-        valt(kryss.stat.checked, kryss.ann.checked);
-      });
-    }
-    ruta.appendChild(k);
+    inre.appendChild(k);
+    inre.appendChild(v);
+    ruta.appendChild(inre);
     d.body.appendChild(ruta);
   }
   function fot() {
@@ -273,10 +296,12 @@
     d.head.appendChild(el('style', {}, CSS));
     fot();
     var val = las('ss_val');
-    if (val && (Date.now() - val.t > DAGAR * 864e5 || ((val.stat || val.ann) && val.v !== IGANG))) { val = null; glom('ss_val'); }
+    if (val && (val.stat || val.ann) && val.v !== IGANG) { val = null; glom('ss_val'); }
     anvand(val || { stat: false, ann: false });
     lyssna();
-    if (!val) fraga();
+    var nekat = false;
+    try { nekat = sessionStorage.getItem('ss_neka') === '1'; } catch (e) {}
+    if (!val && !nekat) fraga();
     if (!d.querySelector('script[src*="cloudflareinsights"]')) {
       skript('https://static.cloudflareinsights.com/beacon.min.js', { 'data-cf-beacon': JSON.stringify({ token: ID.cloudflare }) });
     }
